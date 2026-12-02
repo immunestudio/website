@@ -1,6 +1,339 @@
 {
- "updated": "2026-12-02T13:48:32.841745+00:00",
+ "updated": "2026-12-02T19:45:22.830302+00:00",
  "items": [
+  {
+   "title": "Flock to lay off 28% of its staff",
+   "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T19:39:10+00:00",
+   "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Why the Fujifilm X-T6’s Autofocus Improvements Couldn’t Have Been a Firmware Update",
+   "link": "https://petapixel.com/2026/12/02/why-the-fujifilm-x-t6s-autofocus-improvements-couldnt-have-been-a-firmware-update/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T19:31:28+00:00",
+   "summary": "On paper, much about the Fujifilm X-T6 doesn't seem all that different. It has the same megapixel count as the X-T5, looks pretty much the same, and lacks any big…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Screenshot-2026-12-02-at-14.09.03-2.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Michael Caine’s 11 Most Unforgettable Movie Quotes",
+   "link": "https://nofilmschool.com/michael-caine-movie-quotes",
+   "source": "No Film School",
+   "date": "2026-12-02T19:30:03+00:00",
+   "summary": "We lost Michael Caine yesterday. But I am quite sure he's already booking roles in that big movie studio in the city, where the budgets are endless, and everything plays…",
+   "img": "https://nofilmschool.com/media-library/michael-caines-11-most-unforgettable-movie-quotes.jpg?id=68816611&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T19:29:16+00:00",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+   "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T19:10:51+00:00",
+   "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+   "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T19:08:06+00:00",
+   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Building the Infrastructure for BVLOS: Tulsa Offers a Model for Other U.S. Cities",
+   "link": "https://dronelife.com/2026/12/02/tulsa-bvlos-infrastructure-faa-acceptance/",
+   "source": "DroneLife",
+   "date": "2026-12-02T19:06:10+00:00",
+   "summary": "FAA acceptance of a shared airspace awareness system could help cities attract drone businesses and expand public safety operations. Tulsa Innovation Labs today…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
+   "date": "2026-12-02T19:01:43+00:00",
+   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "A New 7-inch On-Camera Field Monitor is on the Scene With the FeelWorld P7XL",
+   "link": "https://nofilmschool.com/feelworld-p7xl-7-on-camera-field-monitor",
+   "source": "No Film School",
+   "date": "2026-12-02T19:00:02+00:00",
+   "summary": "Another on-camera monitor has been announced; what else is new? Bringing the total to a sum that feels like it could be in the thousands, there are so many high-quality…",
+   "img": "https://nofilmschool.com/media-library/camera-monitor-displays-a-grid-over-a-golden-mountain-sunset-with-the-landscape-blurred-behind-it.jpg?id=68816319&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Xbox is cracking down on achievement stacking",
+   "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+   "source": "The Verge",
+   "date": "2026-12-02T19:00:00+00:00",
+   "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+   "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+   "source": "The Verge",
+   "date": "2026-12-02T18:52:33+00:00",
+   "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "ANRA Technologies Raises $10.3 Million to Expand Global Airspace Management Solutions",
+   "link": "https://dronelife.com/2026/12/02/anra-technologies-funding-airspace-management/",
+   "source": "DroneLife",
+   "date": "2026-12-02T18:36:42+00:00",
+   "summary": "Investment led by Harbert Growth Partners will support commercial drone operations, advanced air mobility, defense and public safety ANRA Technologies has secured $10.3…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+   "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T18:35:45+00:00",
+   "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "DaVinci Resolve Gets Update to Support New Ambisonic Microphone Plus More Audio Improvements",
+   "link": "https://nofilmschool.com/davinci-resolve-update-21-2-1",
+   "source": "No Film School",
+   "date": "2026-12-02T18:30:03+00:00",
+   "summary": "DaVinci Resolve is getting another significant update you need to know about, especially if you’re interested in how your films and videos sound. DaVinci Resolve version…",
+   "img": "https://nofilmschool.com/media-library/audio-mixing-dashboard-showing-instrument-level-meters-and-loudness-readings.jpg?id=68816198&width=980",
+   "cat": "Audio and Light"
+  },
+  {
+   "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+   "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+   "source": "The Verge",
+   "date": "2026-12-02T18:23:07+00:00",
+   "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause via @sejournal, @marie_haynes",
+   "link": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-02T18:00:37+00:00",
+   "summary": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 –…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Fujifilm Also Introduces New Telephoto Zoom to Pair With the Just-Announced X-T6 Camera",
+   "link": "https://nofilmschool.com/fujifilm-xf-50-140mm-f-2-8-r-lm-ois-wr-ii-lens-2678596634",
+   "source": "No Film School",
+   "date": "2026-12-02T18:00:02+00:00",
+   "summary": "All of us APS-C format shooters have to stick together, you know. It’s a tough world out there, so it’s nice to see new cameras and lenses being released to help us out…",
+   "img": "https://nofilmschool.com/media-library/close-up-of-a-person-holding-and-adjusting-a-large-camera-lens.png?id=68816106&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Want to do your own peptide research? There’s a data problem",
+   "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+   "source": "The Verge",
+   "date": "2026-12-02T18:00:00+00:00",
+   "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS538_PEPTIDES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Twitch’s CEO is stepping down",
+   "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+   "source": "The Verge",
+   "date": "2026-12-02T17:47:21+00:00",
+   "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+   "link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+   "source": "The Verge",
+   "date": "2026-12-02T17:42:27+00:00",
+   "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mastodon-5-update.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "OBSBOT’s CEO on Building Cameras That Operate Themselves",
+   "link": "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T17:36:45+00:00",
+   "summary": "Filming a short video could take an entire day of managing moving parts and camera gear. Around 2015, Liu Bo kept noticing the same problem in the online fitness…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/OBSBOT-CEO-Interview-Cover.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Sony Brings Content Authenticity To All Photographers, for a Price",
+   "link": "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T17:20:38+00:00",
+   "summary": "Sony has launched Camera Verify, a new content authenticity solution that allows photographers to issue and share authenticity verification results for photos on the…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/sony-camera-verify-2.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Despite Strong Overall Scores, Some Reviewers Are Lukewarm on the Fujifilm X-T6",
+   "link": "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T17:17:59+00:00",
+   "summary": "The Fujifilm X-T6 finally arrived this week to a strong reception from critics, scoring an 85 on PixelMeter. Those who weren't as taken with the camera cite that it…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Despite-Strong-Overall-Scores-Some-Reviewers-Are-Lukewarm-on-the-Fujifilm-X-T6.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T17:02:00+00:00",
+   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "This AI App Turns Bad Photos Into Professional-Looking Images",
+   "link": "https://petapixel.com/2026/12/02/this-ai-app-turns-bad-photos-into-professional-looking-images/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T17:01:15+00:00",
+   "summary": "Two former Adobe engineers have developed an app designed to transform mediocre photos into images that look more like they were taken by a professional photographer. […",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Phota-Labs1.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Is It Harder to Make Movies Now?",
+   "link": "https://nofilmschool.com/kyle-buchanan-show-directors-debate",
+   "source": "No Film School",
+   "date": "2026-12-02T17:00:02+00:00",
+   "summary": "What a year it's been. And it keeps getting wilder, with the recent news that high-profile producers Pam Abdy and Mike De Luca are moving to Netflix after being pushed…",
+   "img": "https://nofilmschool.com/media-library/a-close-up-of-professional-filming-equipment-capturing-a-scene-outdoors.jpg?id=68815456&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+   "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+   "source": "TechCrunch",
+   "date": "2026-12-02T17:00:02+00:00",
+   "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Scaling U.S. Drone Manufacturing: The Quality Control Challenge",
+   "link": "https://dronelife.com/2026/12/02/weflo-drone-diagnostics-us-manufacturing/",
+   "source": "DroneLife",
+   "date": "2026-12-02T16:37:07+00:00",
+   "summary": "South Korean diagnostics specialist WEFLO opens a California service hub to support automated testing and quality assurance for U.S. defense drone manufacturers. As U.S…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "AI Is Now Ubiquitous With Studio Filmmaking",
+   "link": "https://nofilmschool.com/ai-is-ubiquitous",
+   "source": "No Film School",
+   "date": "2026-12-02T16:30:03+00:00",
+   "summary": "I'm pretty active on social media, so I have been reading and seeing the debate over AI and its uses in movies and TV for the last five or so years, and have been one of…",
+   "img": "https://nofilmschool.com/media-library/the-adventures-of-cliff-booth-trailer.png?id=64009908&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
+   "link": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones/",
+   "source": "DroneDJ",
+   "date": "2026-12-02T16:15:22+00:00",
+   "summary": "Palladyne AI has just pushed autonomous drone swarming to a new milestone. The US-based technology company says its SwarmOS collaborative autonomy software successfully…",
+   "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Palladyne-AI-SwarmOS-autonomous-drones.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "cat": "Drones"
+  },
+  {
+   "title": "Beyond Drone Detection: The Missing Piece in Counter-UAS Intelligence",
+   "link": "https://dronelife.com/2026/12/02/counter-uas-intelligence-afwerx-base-operations/",
+   "source": "DroneLife",
+   "date": "2026-12-02T16:10:55+00:00",
+   "summary": "AFWERX selects Base Operations for funding opportunity of up to $2 million to advance drone threat intelligence for the U.S. Air Force Detecting unauthorized drones is…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "The Fujifilm X-T6 is Here With a Newly Developed 40.2MP Sensor and 8K/30p Video Capabilities",
+   "link": "https://nofilmschool.com/fujifilm-x-t6-announcement",
+   "source": "No Film School",
+   "date": "2026-12-02T16:05:20+00:00",
+   "summary": "Ok, a new camera is here, which means we’re officially past the holiday slump. If anything, this signals things will only heat up from here, in anticipation of NAB 2027…",
+   "img": "https://nofilmschool.com/media-library/fujifilm-x-t6-camera-body-beside-large-x-t6-text-on-a-black-background.jpg?id=68815951&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Film Quote of the Day: Qui-Gon's Last Words in 'The Phantom Menace' Shaped the Entire Saga",
+   "link": "https://nofilmschool.com/qui-gon-words-phantom-menace",
+   "source": "No Film School",
+   "date": "2026-12-02T16:00:02+00:00",
+   "summary": "The Phantom Menace opened May 19, 1999, almost 16 years after Return of the Jedi , and George Lucas wrote and directed it himself. With the prequel trilogy, he had a…",
+   "img": "https://nofilmschool.com/media-library/close-up-of-a-long-haired-bearded-man-with-eyes-closed-against-a-red-lit-background.jpg?id=68809129&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Fujifilm Is Developing a 180-Megapixel GFX Camera",
+   "link": "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T15:45:29+00:00",
+   "summary": "Understandably, most of the attention surrounding Fujifilm's X Summit today in Paris focuses on the brand-new Fujifilm X-T6 and redesigned XF 50-140mm f/2.8 R LM OIS WR…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Screenshot-2026-12-02-at-10.11.39-2.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "FEELWORLD P7XL Released – 7-Inch 10-Bit Monitor with 1500 Nits and a Built-In 31.82Wh Battery",
+   "link": "https://www.cined.com/feelworld-p7xl-released-7-inch-10-bit-1500-nit-monitor-built-in-battery/",
+   "source": "CineD",
+   "date": "2026-12-02T15:43:03+00:00",
+   "summary": "FEELWORLD has released the P7XL, a 7-inch on-camera monitor with a built-in 4300mAh / 31.82Wh battery, so there is no NP-F battery hanging off the back. The 1920×1080…",
+   "img": "https://www.cined.com/content/uploads/2026/12/feelworld-p7xl-7-inch-monitor-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] via @sejournal, @hethr_campbell",
+   "link": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-02T15:34:46+00:00",
+   "summary": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements. The…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas via @sejournal, @gregjarboe",
+   "link": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-02T15:00:34+00:00",
+   "summary": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Ease Off PPC Budgets…",
+   "img": "",
+   "cat": "Marketing"
+  },
   {
    "title": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
    "link": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
@@ -20,24 +353,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Photographer Forced to Defend Images Taken for Washington Post of Afghan Youth",
-   "link": "https://petapixel.com/2026/12/02/photographer-forced-to-defend-images-taken-for-washington-post-of-afghan-youth/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T13:24:27+00:00",
-   "summary": "A photographer has defended his images documenting a little-known group of Afghan boys in a remote mountain village who wear unconventional clothing for the Washington…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/feature.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T13:01:50+00:00",
-   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Find The Constraint Before You Spend More On Marketing",
    "link": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
    "source": "Search Engine Journal",
@@ -47,87 +362,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Spotify Wrapped 2026 ships you with your favorite artists",
-   "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-   "source": "The Verge",
-   "date": "2026-12-02T13:00:00+00:00",
-   "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T13:00:00+00:00",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-   "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T13:00:00+00:00",
-   "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Motional goes driverless in Las Vegas",
-   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T13:00:00+00:00",
-   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Lego will soon let you buy a single Smart Brick for $30",
-   "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
-   "source": "The Verge",
-   "date": "2026-12-02T12:44:16+00:00",
-   "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/lego-smart-brick-sean-hollister-verge-331A1596.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-   "source": "The Verge",
-   "date": "2026-12-02T12:27:57+00:00",
-   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "This Exhibition Celebrates Martin Parr’s Fascination With Amateur Photography",
-   "link": "https://petapixel.com/2026/12/02/this-exhibition-celebrates-martin-parrs-fascination-with-amateur-photography/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T12:00:27+00:00",
-   "summary": "An exhibition will celebrate photographer Martin Parr's longstanding interest in amateur photography, featuring a collection of family photographs brought together…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/martin-parr-foundation-exhibition-feature.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Photographer’s Snowflake Images Appear on Canadian Postage Stamps",
-   "link": "https://petapixel.com/2026/12/02/photographers-snowflake-images-appear-on-canadian-postage-stamps/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T12:00:24+00:00",
-   "summary": "Photographer Don Komarechka has spent more than 15 years documenting the intricate beauty of snowflakes. Now, his macro photography is appearing on a series of Canadian…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Snowflake-Images.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Will Congress hunt Jensen Huang for sport?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-   "source": "The Verge",
-   "date": "2026-12-02T12:00:00+00:00",
-   "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
    "link": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
    "source": "Search Engine Journal",
@@ -135,114 +369,6 @@
    "summary": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning. The post Google’s AI Distillation Reports Add…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Photographer Creates Free Directory of Darkrooms Around the World",
-   "link": "https://petapixel.com/2026/12/02/photographer-creates-free-directory-of-darkrooms-around-the-world/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T11:39:09+00:00",
-   "summary": "A photographer and silver gelatin printer has created a free online directory documenting darkrooms around the world, in an effort to celebrate the art of analog…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/InMyDarkroom3.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Apple Now Lets You Give Your Photos Star Ratings",
-   "link": "https://petapixel.com/2026/12/02/apple-finally-lets-you-give-your-photos-star-ratings/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T11:21:10+00:00",
-   "summary": "Apple has introduced star ratings to its Photos app, allowing users to rank their photos and videos. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/apple-photos.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Congressman Posts Bizarre AI Photo of His Family Watching Football",
-   "link": "https://petapixel.com/2026/12/02/congressman-posts-bizarre-ai-photo-of-his-family-watching-football/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T11:09:56+00:00",
-   "summary": "Rep. Ro Khanna has acknowledged using AI to edit a photograph he shared on social media showing himself watching a football game with his father, following criticism…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Ro-Khanna-AI-Photo-feature.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "FUJIFILM X-T6 First Look and Sample Footage",
-   "link": "https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage/",
-   "source": "CineD",
-   "date": "2026-12-02T10:34:56+00:00",
-   "summary": "The FUJIFILM X-T6 is here, and I took it for a short spin. This camera is made for taking photos first, but it strikes a perfect balance between its photo capabilities…",
-   "img": "https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-First-Look-6-300x169.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "FUJINON XF50-140mm F2.8 R LM OIS WR II Announced – 38% Lighter, Internal Zoom, 0.5m Close Focus",
-   "link": "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus/",
-   "source": "CineD",
-   "date": "2026-12-02T10:11:22+00:00",
-   "summary": "FUJIFILM has announced the FUJINON XF50-140mm F2.8 R LM OIS WR II, the second generation of its constant-aperture telephoto zoom for X Series cameras. The new version is…",
-   "img": "https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4-300x169.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "FUJIFILM X-T6 Announced – 40.2MP X-Trans CMOS 6 HR, 8K/30p, 8-Stop IBIS, and New FORTE CHROME Film Simulation",
-   "link": "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/",
-   "source": "CineD",
-   "date": "2026-12-02T10:02:54+00:00",
-   "summary": "FUJIFILM has announced the X-T6, the first camera of the sixth generation of its X Series. It combines a new 40.2MP back-illuminated X-Trans CMOS 6 HR sensor with the…",
-   "img": "https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4-300x169.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
-   "link": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T10:01:18+00:00",
-   "summary": "The Fujifilm APS-C family of cameras is a vast and varied one, from the compact X100 series of companion cameras to the full-featured X-H2 line of cameras. There is no…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Fujifilm-X-T6-Review-Autofocus-Fujifilms-Final-Hurdle-Has-Been-Cleared-1600x840.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Fujifilm’s Shrunk-Down 50-140mm f/2.8 R LM OIS WR II Is All-Around Improved",
-   "link": "https://petapixel.com/2026/12/02/fujifilms-shrunk-down-50-140mm-f-2-8-r-lm-ois-wr-ii-is-all-around-improved/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T10:00:54+00:00",
-   "summary": "Fujifilm has announced the XF50-140mm f/2.8 R LM OIS WR II, the second iteration of the mid- to telephoto zoom that features a lighter design, improved close focusing…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Fujifilms-Shrunk-Down-50-140mm-f2.8-R-LM-OIS-WR-II-Is-All-Around-Improved.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The Fujifilm X-T6 Features New Processor, Sensor, and Dramatically Improved Autofocus",
-   "link": "https://petapixel.com/2026/12/02/the-fujifilm-x-t6-features-new-processor-sensor-and-dramatically-improved-autofocus/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T10:00:46+00:00",
-   "summary": "Fujifilm has announced the X-T6, the first in its sixth generation of X Series mirrorless cameras that features a newly developed 40.2-megapixel back-illuminated X-Trans…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/The-Fujifilm-X-T6-Features-New-Processor-Sensor-and-Dramatically-Improved-Autofocus.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "After over a decade, Fujifilm’s updating its 50-140mm to make it 38% lighter",
-   "link": "https://www.dpreview.com/news/after-over-a-decade-fujifilms-updating-its-50-140mm-to-make-it-38-lighter/",
-   "source": "DPReview",
-   "date": "2026-12-02T10:00:00+00:00",
-   "summary": "The second-generation lens also sees improvements in close focusing and video performance.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/M-PI-Fujifilm-XF50-140iisideLeft.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Fujifilm X-T6 review: all polish but few fireworks",
-   "link": "https://www.dpreview.com/reviews/fujifilm-x-t6-all-polish-but-few-fireworks/",
-   "source": "DPReview",
-   "date": "2026-12-02T10:00:00+00:00",
-   "summary": "The Fujifilm X-T6 is the latest version of the company’s APS-C mirrorless camera aimed at enthusiast photographers. It takes many of the elements of the X-T5 and…",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_X-T6_3qtr_16x9.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-   "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-   "source": "The Verge",
-   "date": "2026-12-02T10:00:00+00:00",
-   "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/fujifilm1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
@@ -261,60 +387,6 @@
    "summary": "DJI has released a substantial firmware update for its Osmo Action 6 , bringing new creative options, accessory compatibility, and image quality improvements to its…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2025/11/dji-osmo-action-6-camera-global-launch.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "The Godox IT32R is a new take on one of our favorite flashes",
-   "link": "https://www.dpreview.com/news/godox-it32r-announcement/",
-   "source": "DPReview",
-   "date": "2026-12-02T07:25:03+00:00",
-   "summary": "It uses the same magnetic trigger system, but has a round head.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m-pi-godox-it32r-on-blue-white-background-16x9-Lead-1.jpg",
-   "cat": "Audio and Light"
-  },
-  {
-   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-   "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T07:00:00+00:00",
-   "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T23:45:58+00:00",
-   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T23:25:16+00:00",
-   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-   "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T23:00:00+00:00",
-   "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Congress passed a giant infrastructure bill",
-   "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-   "source": "The Verge",
-   "date": "2026-12-01T22:59:01+00:00",
-   "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "A New Camera Drone is on the Scene as Ruko Launches an Update to Its F11PRO 2 Plus",
@@ -389,33 +461,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-01T13:45:25+00:00",
-   "summary": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand. The post…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-01T13:30:18+00:00",
-   "summary": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-01T13:00:23+00:00",
-   "summary": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor’s…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
    "title": "How to Build an AI Brain: Never Re-Explain, Repeat, or Re-Upload Again",
    "link": "https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/",
    "source": "Social Media Examiner",
@@ -457,51 +502,6 @@
    "source": "DroneLife",
    "date": "2026-11-30T16:52:59+00:00",
    "summary": "Everdrone’s emergency response system delivers critical medical equipment and alerts nearby residents to a medical emergency A man in Askim, Sweden, has survived a…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "SkyDrive and Ryobi Partner to Reduce Air Taxi Weight and Manufacturing Costs",
-   "link": "https://dronelife.com/2026/11/30/skydrive-ryobi-air-taxi-manufacturing/",
-   "source": "DroneLife",
-   "date": "2026-11-30T16:39:28+00:00",
-   "summary": "Japanese automotive parts manufacturer invests in SkyDrive, bringing mass-production expertise to the emerging electric aircraft industry Japanese electric aircraft…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Pendleton UAS Range Develops New Urban Drone Testing Facility",
-   "link": "https://dronelife.com/2026/11/29/pendleton-urban-drone-testing-facility/",
-   "source": "DroneLife",
-   "date": "2026-11-29T13:43:14+00:00",
-   "summary": "New infrastructure will support drone testing, autonomous systems development, and public safety training in simulated urban environments The Pendleton UAS Range (PUR)…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Everdrone and Avincis Test Technology to Help Drones and Helicopters Share Airspace Safely",
-   "link": "https://dronelife.com/2026/11/29/everdrone-drone-helicopter-airspace-safety/",
-   "source": "DroneLife",
-   "date": "2026-11-29T13:30:33+00:00",
-   "summary": "Electronic conspicuity technology allows air ambulance pilots to see nearby emergency response drones on existing navigation systems. Swedish drone technology company…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Beyond Weather Balloons: Drones Help Close Critical Forecasting Gaps",
-   "link": "https://dronelife.com/2026/11/29/weather-drones-meteomatics-forecasting/",
-   "source": "DroneLife",
-   "date": "2026-11-29T13:20:02+00:00",
-   "summary": "Meteomatics expands its Oklahoma drone network in partnership with NOAA, supporting severe weather forecasting and the growing demand for energy industry data. by…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Beyond RF Detection: Protecting the Las Vegas Grand Prix from Drone Threats",
-   "link": "https://dronelife.com/2026/11/29/las-vegas-grand-prix-drone-security/",
-   "source": "DroneLife",
-   "date": "2026-11-29T13:05:49+00:00",
-   "summary": "Robin Radar and Las Vegas police integrate radar-based drone detection into a broader airspace security operation. Robin Radar Systems partnered with the Las Vegas…",
    "img": "",
    "cat": "Drones"
   },
