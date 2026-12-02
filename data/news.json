@@ -1,32 +1,212 @@
 {
- "updated": "2026-12-01T19:45:12.552283+00:00",
+ "updated": "2026-12-02T01:35:39.762380+00:00",
  "items": [
   {
-   "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-   "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-01T19:39:34+00:00",
-   "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
+   "title": "The Fascinating Winners of the Royal Society Publishing Photography Competition 2026",
+   "link": "https://petapixel.com/2026/12/01/the-fascinating-winners-of-the-royal-society-publishing-photography-competition-2026/",
+   "source": "PetaPixel",
+   "date": "2026-12-02T00:01:44+00:00",
+   "summary": "A microscope image titled ‘(Dis)order in the Forest’ has been announced as the winner of the Royal Society Publishing Photography Competition 2026, showing a collection…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Royal-Society-Publishing-Photography-Competition.jpg",
+   "cat": "Cameras"
   },
   {
-   "title": "AI data startup Eon raises $250M at $7B valuation",
-   "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
    "source": "TechCrunch",
-   "date": "2026-12-01T19:38:52+00:00",
-   "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+   "date": "2026-12-01T23:45:58+00:00",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
    "img": "",
    "cat": "Tech and AI"
   },
   {
-   "title": "Wrapped 2026: the annual app recaps are back again",
-   "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-   "source": "The Verge",
-   "date": "2026-12-01T19:17:51+00:00",
-   "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T23:25:16+00:00",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "img": "",
    "cat": "Tech and AI"
+  },
+  {
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T23:00:00+00:00",
+   "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Congress passed a giant infrastructure bill",
+   "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+   "source": "The Verge",
+   "date": "2026-12-01T22:59:01+00:00",
+   "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Jensen Huang’s congressional gauntlet is just getting started",
+   "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+   "source": "The Verge",
+   "date": "2026-12-01T22:53:54+00:00",
+   "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Itch.io announces indie game festival after Steam cancellation",
+   "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+   "source": "The Verge",
+   "date": "2026-12-01T22:30:58+00:00",
+   "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "source": "The Verge",
+   "date": "2026-12-01T22:15:33+00:00",
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "The FX5 is the Latest Sony Cinema Camera to Become Officially Approved for Netflix",
+   "link": "https://nofilmschool.com/sony-fx5-netflix-approved",
+   "source": "No Film School",
+   "date": "2026-12-01T22:00:02+00:00",
+   "summary": "Congrats, Sony—you have another cinema camera on Netflix’s elusive and prestigious \"officially approved” list , meaning any of you Sony FX5 owners or users out there can…",
+   "img": "https://nofilmschool.com/media-library/a-man-checks-a-camera-in-a-rocky-desert-at-sunset.jpg?id=68809558&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+   "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T21:34:28+00:00",
+   "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Best Buy is selling physical movies in stores again",
+   "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+   "source": "The Verge",
+   "date": "2026-12-01T21:33:49+00:00",
+   "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T21:31:12+00:00",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "A New Camera Drone is on the Scene as Ruko Launches an Update to Its F11PRO 2 Plus",
+   "link": "https://nofilmschool.com/ruko-f11pro-2-plus-rc4",
+   "source": "No Film School",
+   "date": "2026-12-01T21:30:02+00:00",
+   "summary": "The never-ending DJI drone ban saga in the US is, as you might expect, still ongoing and shows no sign of ending. If you’re an aerial videographer or filmmaker looking…",
+   "img": "https://nofilmschool.com/media-library/a-gray-camera-drone-hovers-in-front-of-a-blurred-green-background.jpg?id=68809430&width=980",
+   "cat": "Drones"
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T21:21:29+00:00",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-01T21:12:15+00:00",
+   "summary": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "source": "The Verge",
+   "date": "2026-12-01T21:07:43+00:00",
+   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Blackmagic Design’s Desktop Video Adds Major Improvements for These DeckLink IP Cards",
+   "link": "https://nofilmschool.com/desktop-video-update-16-6",
+   "source": "No Film School",
+   "date": "2026-12-01T21:00:03+00:00",
+   "summary": "Continuing the holiday tradition, Blackmagic Design has another free firmware update ready to roll out for a wide range of its Desktop Video products. Blackmagic Design…",
+   "img": "https://nofilmschool.com/media-library/hands-hold-a-blackmagic-design-graphics-card-above-a-video-editing-workstation.jpg?id=68809327&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "TechCrunch",
+   "date": "2026-12-01T20:50:04+00:00",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+   "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+   "source": "The Verge",
+   "date": "2026-12-01T20:45:10+00:00",
+   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "John Waters' Top 10 Movies of 2026",
+   "link": "https://nofilmschool.com/john-waters-best-movies-2026",
+   "source": "No Film School",
+   "date": "2026-12-01T20:30:02+00:00",
+   "summary": "Every December, when most film critics are busy polishing off safe Best Of lists, the Pope of Trash delivers his own canon of must-watch movies that shoot to the top of…",
+   "img": "https://nofilmschool.com/media-library/john-waters-top-ten-movies-of-2026.jpg?id=34060807&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
+   "link": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-01T20:00:22+00:00",
+   "summary": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Instead of Writing What You Know, Write What You Feel",
+   "link": "https://nofilmschool.com/instead-of-writing-what-you-know-write-what-you-feel",
+   "source": "No Film School",
+   "date": "2026-12-01T20:00:02+00:00",
+   "summary": "If there's one thing I love more than screenwriting itself, it's sitting and talking to other writers about process and craft. That's why I was so excited to be invited…",
+   "img": "https://nofilmschool.com/media-library/write-what-you-feel.jpg?id=34057652&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The Best Michael Caine Movies",
+   "link": "https://nofilmschool.com/best-michael-caine-movies",
+   "source": "No Film School",
+   "date": "2026-12-01T19:37:52+00:00",
+   "summary": "Hollywood was built on legendary actors from around the world who worked for decades, starring in our classic films and career-defining roles. They made the biz global…",
+   "img": "https://nofilmschool.com/media-library/michael-caine-in-the-dark-knight.jpg?id=68810493&width=980",
+   "cat": "Cameras"
   },
   {
    "title": "Japan’s High School Photo Contest Winners Show Photography’s Bright Future",
@@ -47,33 +227,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
-   "link": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
-   "source": "The Verge",
-   "date": "2026-12-01T19:00:00+00:00",
-   "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T18:59:25+00:00",
-   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
-   "link": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads",
-   "source": "The Verge",
-   "date": "2026-12-01T18:54:58+00:00",
-   "summary": "The collective bargaining agreement between Major League Baseball and the union representing the players is set to expire at 11:59PM ET tonight. In the hours leading up…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2302470713.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Digital PR Is Not Link Building – 6 Habits To Drop",
    "link": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
    "source": "Search Engine Journal",
@@ -81,15 +234,6 @@
    "summary": "Earn stronger digital PR coverage by replacing link-building habits with relevant pitches, timely stories, and goals that go beyond backlink counts. The post Digital PR…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
-   "link": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-01T17:58:48+00:00",
-   "summary": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/257536_Powerbeats_Pro_2_AKrales_0295.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Neurotech Startup Turns Brain-Implanted Pigeons Into Flying Cameras",
@@ -101,15 +245,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T17:45:00+00:00",
-   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "FAA Faces December 7 Deadline for Final BVLOS Drone Rule",
    "link": "https://dronelife.com/2026/12/01/faa-bvlos-rule-december-7-deadline/",
    "source": "DroneLife",
@@ -117,15 +252,6 @@
    "summary": "With less than a week until the statutory deadline, the drone industry awaits one of its most significant regulatory developments. The commercial drone industry is…",
    "img": "",
    "cat": "Drones"
-  },
-  {
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge",
-   "date": "2026-12-01T17:34:13+00:00",
-   "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "The Art of Creative Tension: Michael Russell Gunn on Sorkin, Packaging & 'The Brink of War'",
@@ -146,24 +272,6 @@
    "cat": "Drones"
   },
   {
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T17:15:52+00:00",
-   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Meta’s next social app, IRL, is designed to get people offline",
-   "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T17:15:28+00:00",
-   "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Sculpting Rhythm and Resilience: Editing 'Travis Barker: Louder Than Fear'",
    "link": "https://nofilmschool.com/travis-barker-documentary",
    "source": "No Film School",
@@ -171,15 +279,6 @@
    "summary": "As a Blink-182 fan, I was pumped to dive into Travis Barker: Louder Than Fear, which is an unconventional rock documentary. Sure, it charts the meteoric rise of one of…",
    "img": "https://nofilmschool.com/media-library/travis-barker-louder-than-fear.webp?id=68808941&width=980",
    "cat": "Cameras"
-  },
-  {
-   "title": "Xbox finds a way forward for its Blade game and Arkane",
-   "link": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
-   "source": "The Verge",
-   "date": "2026-12-01T17:00:00+00:00",
-   "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/yXT9Lzrt7E8-HD.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "From Crewed Helicopters to Drones: A New Model for Powerline Inspections",
@@ -200,7 +299,7 @@
    "cat": "Cameras"
   },
   {
-   "title": "7 Photographers on the Lengths They Went to for One Shot, From a Giant Wave at Jaws to Everest",
+   "title": "From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot",
    "link": "https://www.dpreview.com/articles/readers-hardest-won-photos-from-a-giza-eclipse-to-a-47-foot-print/",
    "source": "DPReview",
    "date": "2026-12-01T16:35:19+00:00",
@@ -218,69 +317,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-   "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-   "source": "TechCrunch",
-   "date": "2026-12-01T16:15:38+00:00",
-   "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Threads will let you suggest and vote for new communities",
-   "link": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
-   "source": "The Verge",
-   "date": "2026-12-01T16:10:38+00:00",
-   "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hero--GTM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
-   "link": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/",
-   "source": "CineD",
-   "date": "2026-12-01T16:08:00+00:00",
-   "summary": "Sony has added firmware version 4.0 to the BURANO roadmap, and it targets the high end of production. According to Sony, the update arrives “from May 2027 or later” and…",
-   "img": "https://www.cined.com/content/uploads/2026/05/Sony-BURANO-5-300x169.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Building an On-the-Go Photo Kit With ProMaster",
-   "link": "https://petapixel.com/2026/12/01/building-an-on-the-go-photo-kit-with-promaster/",
-   "source": "PetaPixel",
-   "date": "2026-12-01T16:00:17+00:00",
-   "summary": "A good camera bag needs to do more than simply carry equipment. It should make it easy to bring the right gear, keep accessories organized, and leave room for the things…",
-   "img": "https://petapixel.com/assets/uploads/2026/11/promasternovfeatured.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Pick a Genre and Beat It Up, Taylor Sheridan Says",
-   "link": "https://nofilmschool.com/taylor-sheridan-screenwriting-advice",
-   "source": "No Film School",
-   "date": "2026-12-01T16:00:02+00:00",
-   "summary": "About 15 years ago, Taylor Sheridan was an actor, best known as Deputy Chief David Hale on Sons of Anarchy . He was creatively frustrated and tired of reading lines that…",
-   "img": "https://nofilmschool.com/media-library/two-men-sit-beneath-a-swing-set-in-a-snowy-yard-one-wears-a-cowboy-hat-the-other-blue-face-paint.jpg?id=68805709&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Intrepid Unveils the 4×5 Pro, Its New Flagship Large-Format Analog Camera",
-   "link": "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera/",
-   "source": "PetaPixel",
-   "date": "2026-12-01T15:49:37+00:00",
-   "summary": "Intrepid Camera has announced the 4x5 Pro, a new flagship large-format analog field camera. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/intrepid-4x5-pro-featured.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Equity and Pact Agree First UK-Wide AI Protections for Film and TV Performers",
-   "link": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
-   "source": "CineD",
-   "date": "2026-12-01T15:15:56+00:00",
-   "summary": "UK performers’ union Equity has agreed AI protections for film and TV performers with the producers’ association Pact, the first UK-wide collective agreement of its…",
-   "img": "https://www.cined.com/content/uploads/2026/11/equity-pact-ai-protections-vote-yes-members-featured-16x9-1-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
    "link": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
    "source": "Search Engine Journal",
@@ -288,15 +324,6 @@
    "summary": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business. The…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Sony 400mm F4.5 earns Best Prime Lens in the 2026 Annual DPReview Awards",
-   "link": "https://www.dpreview.com/news/sony-400mm-f4-5-earns-best-prime-lens-in-the-2026-annual-dpreview-awards/",
-   "source": "DPReview",
-   "date": "2026-12-01T14:14:56+00:00",
-   "summary": "Sony's 400mm F4.5 is light enough to carry all day, and its design sets a standard for what a super-telephoto can be.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/11/16_9-DPR-AA-2026-BEST-PRIME-LENS-WINNER.jpg",
-   "cat": "Cameras"
   },
   {
    "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
@@ -308,7 +335,7 @@
    "cat": "Marketing"
   },
   {
-   "title": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode via @sejournal, @MattGSouthern",
+   "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
    "source": "Search Engine Journal",
    "date": "2026-12-01T13:30:18+00:00",
@@ -398,15 +425,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
-   "source": "Search Engine Journal",
-   "date": "2026-11-30T18:57:17+00:00",
-   "summary": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them. The post Google…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
    "title": "Sky Dragon: AEROS Takes Counter-Drone Technology Into the Air",
    "link": "https://dronelife.com/2026/11/30/sky-dragon-aeros-counter-drone-system/",
    "source": "DroneLife",
@@ -414,15 +432,6 @@
    "summary": "New airship-based system aims to protect stadiums, airports and critical infrastructure through airborne detection and physical drone capture. California-based aerospace…",
    "img": "",
    "cat": "Drones"
-  },
-  {
-   "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
-   "source": "Search Engine Journal",
-   "date": "2026-11-30T17:30:50+00:00",
-   "summary": "Google will turn on landing page image extraction by default for new Performance Max campaigns, even when the account-level Dynamic images setting is off. The post…",
-   "img": "",
-   "cat": "Marketing"
   },
   {
    "title": "Drone-Delivered Defibrillator Helps Save Cardiac Arrest Patient in Sweden",
@@ -475,15 +484,6 @@
    "source": "DroneLife",
    "date": "2026-11-29T13:20:02+00:00",
    "summary": "Meteomatics expands its Oklahoma drone network in partnership with NOAA, supporting severe weather forecasting and the growing demand for energy industry data. by…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Beyond RF Detection: Protecting the Las Vegas Grand Prix from Drone Threats",
-   "link": "https://dronelife.com/2026/11/29/las-vegas-grand-prix-drone-security/",
-   "source": "DroneLife",
-   "date": "2026-11-29T13:05:49+00:00",
-   "summary": "Robin Radar and Las Vegas police integrate radar-based drone detection into a broader airspace security operation. Robin Radar Systems partnered with the Las Vegas…",
    "img": "",
    "cat": "Drones"
   },
