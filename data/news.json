@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-03T01:54:58.254311+00:00",
+ "updated": "2026-12-03T08:07:46.211223+00:00",
  "items": [
+  {
+   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+   "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "source": "TechCrunch",
+   "date": "2026-12-03T05:00:00+00:00",
+   "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Nikon Z70 Review: The Much-Needed Return of a Pro APS-C Camera",
+   "link": "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
+   "source": "PetaPixel",
+   "date": "2026-12-03T04:01:32+00:00",
+   "summary": "I argue that Nikon needed to make the Z70 and give some love back to its APS-C line of cameras, especially for those who fondly remember the D500. For $2,200, you can…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Nikon-Z70-Review-The-Much-Needed-Return-of-a-Pro-APS-C-Camera-1600x840.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Nikon is working on an ultrawide zoom for APS-C: the 8-16mm F2.8",
+   "link": "https://www.dpreview.com/news/nikon-8-16mm-f2p8-dx-development-announcement/",
+   "source": "DPReview",
+   "date": "2026-12-03T04:01:00+00:00",
+   "summary": "The lens is currently in development.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m_pi_nikon_dx_8-16mm_f2p8-16x9-Lead-1.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Nikon Z70 review: The APS-C flagship DX fans have waited for",
+   "link": "https://www.dpreview.com/reviews/nikon-z70-review-the-aps-c-flagship-dx-fans-have-waited-for/",
+   "source": "DPReview",
+   "date": "2026-12-03T04:01:00+00:00",
+   "summary": "41MP. Up to 17fps for full-res, 14-bit Raw. Excellent ergonomics and controls. It's been almost a decade since we've seen something like this from Nikon.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/10/pi_nikon_z70_laying_flat_sensor.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The Nikon Z70 Brings High-Resolution and High-Speed to APS-C Photographers",
+   "link": "https://petapixel.com/2026/12/02/the-nikon-z70-brings-high-resolution-and-high-speed-to-aps-c-photographers/",
+   "source": "PetaPixel",
+   "date": "2026-12-03T04:00:37+00:00",
+   "summary": "Nikon has announced the Z70, a new high-speed camera designed for sports, wildlife, and travel, which is built around a brand-new 41-megapixel backside-illuminated CMOS…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/The-Nikon-Z70-Brings-High-Resolution-and-High-Speed-to-APS-C-Photographers.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Nikon Is Developing a Nikkor Z DX 8-16mm f/2.8 Lens, Its Widest-Ever APS-C Zoom",
+   "link": "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom/",
+   "source": "PetaPixel",
+   "date": "2026-12-03T04:00:06+00:00",
+   "summary": "Alongside the DX-format (APS-C) mirrorless camera Z70, Nikon announced that it is developing a new DX zoom lens: the Nikkor Z DX 8-16mm f/2.8 VR. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/nikkor-z-dx-8-16mm-featured.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+   "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+   "source": "The Verge",
+   "date": "2026-12-03T02:27:25+00:00",
+   "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch",
+   "date": "2026-12-03T02:10:36+00:00",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
    "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
@@ -164,33 +236,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T19:29:16+00:00",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-   "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T19:10:51+00:00",
-   "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-   "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-   "source": "TechCrunch",
-   "date": "2026-12-02T19:08:06+00:00",
-   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Building the Infrastructure for BVLOS: Tulsa Offers a Model for Other U.S. Cities",
    "link": "https://dronelife.com/2026/12/02/tulsa-bvlos-infrastructure-faa-acceptance/",
    "source": "DroneLife",
@@ -263,51 +308,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Despite Strong Overall Scores, Some Reviewers Are Lukewarm on the Fujifilm X-T6",
-   "link": "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T17:17:59+00:00",
-   "summary": "The Fujifilm X-T6 finally arrived this week to a strong reception from critics, scoring an 85 on PixelMeter. Those who weren't as taken with the camera cite that it…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Despite-Strong-Overall-Scores-Some-Reviewers-Are-Lukewarm-on-the-Fujifilm-X-T6.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Fujifilm X-T6 review AMA with Richard Butler on Reddit",
-   "link": "https://www.dpreview.com/articles/fujifilm-x-t6-review-ama-with-richard-butler-on-reddit/",
-   "source": "DPReview",
-   "date": "2026-12-02T17:12:29+00:00",
-   "summary": "Richard Butler, who reviewed the Fujifilm X-T6, answers your questions on the r/Cameras subreddit today.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm-X-T6-Reddit-AMA-Studio-Shot-no-ama-circle-square.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "This AI App Turns Bad Photos Into Professional-Looking Images",
-   "link": "https://petapixel.com/2026/12/02/this-ai-app-turns-bad-photos-into-professional-looking-images/",
-   "source": "PetaPixel",
-   "date": "2026-12-02T17:01:15+00:00",
-   "summary": "Two former Adobe engineers have developed an app designed to transform mediocre photos into images that look more like they were taken by a professional photographer. […",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Phota-Labs1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Is It Harder to Make Movies Now?",
-   "link": "https://nofilmschool.com/kyle-buchanan-show-directors-debate",
-   "source": "No Film School",
-   "date": "2026-12-02T17:00:02+00:00",
-   "summary": "What a year it's been. And it keeps getting wilder, with the recent news that high-profile producers Pam Abdy and Mike De Luca are moving to Netflix after being pushed…",
-   "img": "https://nofilmschool.com/media-library/a-close-up-of-professional-filming-equipment-capturing-a-scene-outdoors.jpg?id=68815456&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "2026 DPReview Awards: Canon EOS R8 Mark II earns Honorable Mention for Best Entry-Level Camera",
-   "link": "https://www.dpreview.com/news/2026-dpreview-awards-canon-eos-r8-mark-ii-earns-honorable-mention-for-best-entry-level-camera/",
-   "source": "DPReview",
-   "date": "2026-12-02T16:59:06+00:00",
-   "summary": "A strong showing for Canon's most affordable full-frame camera with IBIS.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/gn-DPR-AA-2026-BEST-ENTRY-LEVEL-CAMERA-HONORABLE-MENTION.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Scaling U.S. Drone Manufacturing: The Quality Control Challenge",
    "link": "https://dronelife.com/2026/12/02/weflo-drone-diagnostics-us-manufacturing/",
    "source": "DroneLife",
@@ -371,11 +371,11 @@
    "cat": "Marketing"
   },
   {
-   "title": "Find The Constraint Before You Spend More On Marketing",
+   "title": "More Leads Won’t Fix A Stalled Pipeline – Find The Constraint First",
    "link": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
    "source": "Search Engine Journal",
    "date": "2026-12-02T13:00:40+00:00",
-   "summary": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post Find The…",
+   "summary": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post More Leads…",
    "img": "",
    "cat": "Marketing"
   },
