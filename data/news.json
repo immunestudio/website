@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T01:56:06.320789+00:00",
+ "updated": "2026-12-04T06:57:56.478995+00:00",
  "items": [
+  {
+   "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-04T02:57:41+00:00",
+   "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google’s UK AI Click…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-04T02:24:36+00:00",
+   "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google’s Core…",
+   "img": "",
+   "cat": "Marketing"
+  },
   {
    "title": "T. Rowe Price raises $880M for late-stage startups",
    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -119,11 +137,11 @@
    "cat": "Cameras"
   },
   {
-   "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+   "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
    "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
    "source": "TechCrunch",
    "date": "2026-12-03T21:58:21+00:00",
-   "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+   "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -150,7 +168,7 @@
    "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
    "source": "TechCrunch",
    "date": "2026-12-03T21:43:28+00:00",
-   "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+   "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -423,24 +441,6 @@
    "summary": "AFWERX selects Base Operations for funding opportunity of up to $2 million to advance drone threat intelligence for the U.S. Air Force Detecting unauthorized drones is…",
    "img": "",
    "cat": "Drones"
-  },
-  {
-   "title": "Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-02T15:34:46+00:00",
-   "summary": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements. The…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas via @sejournal, @gregjarboe",
-   "link": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-02T15:00:34+00:00",
-   "summary": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Cut PPC Budgets After…",
-   "img": "",
-   "cat": "Marketing"
   },
   {
    "title": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
