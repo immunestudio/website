@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-04T18:53:04.680165+00:00",
+ "updated": "2026-12-05T00:57:46.265975+00:00",
  "items": [
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "date": "2026-12-05T00:14:47+00:00",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "source": "The Verge",
+   "date": "2026-12-04T23:32:35+00:00",
+   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "source": "The Verge",
+   "date": "2026-12-04T22:57:28+00:00",
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Drugs aren’t good for everyone",
+   "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+   "source": "The Verge",
+   "date": "2026-12-04T22:57:14+00:00",
+   "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Yo is back to remind us of a time when the internet was fun",
+   "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+   "source": "TechCrunch",
+   "date": "2026-12-04T22:22:13+00:00",
+   "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "date": "2026-12-04T22:07:35+00:00",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+   "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+   "source": "The Verge",
+   "date": "2026-12-04T21:42:36+00:00",
+   "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Just Send the Email: How a Micro-Budget Film Made It to Criterion",
+   "link": "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion",
+   "source": "No Film School",
+   "date": "2026-12-04T21:30:03+00:00",
+   "summary": "In this episode of the No Film School Podcast , co-directors Travis Wood and Alex Mallis join host GG Hawkins to break down how they made The Travel Companion , a…",
+   "img": "https://nofilmschool.com/media-library/the-travel-companion.webp?id=68830814&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Fujifilm hints at 180MP for GFX medium format",
+   "link": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
+   "source": "DPReview",
+   "date": "2026-12-04T21:25:37+00:00",
+   "summary": "Post-credit reveal from Paris suggests a new frontier in resolution for the GFX series",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_180MP_X-Summit_2026_screengrab.png",
+   "cat": "Cameras"
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "date": "2026-12-04T21:02:42+00:00",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "I Found a 35-Year-Old Manuscript in My Garage. I Had 17 Days to Turn It Into My First Feature Film",
+   "link": "https://nofilmschool.com/henry-quilici-bridged",
+   "source": "No Film School",
+   "date": "2026-12-04T21:00:03+00:00",
+   "summary": "Most people who go through the old boxes in the garage find tax returns and a broken VCR. Years ago, I found the dusty manuscript of a medical sci-fi thriller, an…",
+   "img": "https://nofilmschool.com/media-library/neal-mcdonough-in-bridged.png?id=68812487&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "source": "TechCrunch",
+   "date": "2026-12-04T20:51:06+00:00",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Here's Your 2026 Movie Bingo Card",
+   "link": "https://nofilmschool.com/2026-movie-bingo-card",
+   "source": "No Film School",
+   "date": "2026-12-04T20:30:03+00:00",
+   "summary": "Looking back on this year, you may have realized that it's been a generational time for movies. Like, years this good really do not come around that often—the closest…",
+   "img": "https://nofilmschool.com/media-library/collage-of-actors-in-dramatic-roles-including-a-nasa-suited-man-and-a-red-haired-woman.png?id=68830383&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Dampened Demand and Decreased Production Are Sore Spots for the Camera Industry",
+   "link": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
+   "source": "PetaPixel",
+   "date": "2026-12-04T20:18:29+00:00",
+   "summary": "When PetaPixel shared the slumping digital camera sales numbers in CIPA's earlier report, the discussion primarily focused on dipping digital camera shipments. With…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/camera-produciton-factory-fujifilm.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+   "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-04T20:00:06+00:00",
+   "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Capture On-the-Go Content With These On-Sale DJI Osmo Action Cams",
+   "link": "https://nofilmschool.com/dji-osmo-pocket-4-action-cam",
+   "source": "No Film School",
+   "date": "2026-12-04T20:00:03+00:00",
+   "summary": "If you're looking to record fun action and adventure content, then you're going to want the right action cam for the job. And while there are plenty of GoPro options and…",
+   "img": "https://nofilmschool.com/media-library/capture-on-the-go-content-with-these-on-sale-dji-osmo-action-cams.png?id=68830396&width=980",
+   "cat": "Drones"
+  },
+  {
+   "title": "We answered Reddit’s Fujifilm X-T6 questions on autofocus, buffer depth and upgrading",
+   "link": "https://www.dpreview.com/articles/we-answered-reddits-fujifilm-x-t6-questions-on-autofocus-buffer-depth-and-upgrading/",
+   "source": "DPReview",
+   "date": "2026-12-04T19:58:02+00:00",
+   "summary": "Richard Butler, who reviewed the Fujifilm X-T6, answers your questions on the r/Cameras subreddit today.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm-X-T6-Reddit-AMA-Studio-Shot-no-ama-circle-square.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "10 Movies That Define Chris Columbus’ Career",
+   "link": "https://nofilmschool.com/chris-columbus-movies",
+   "source": "No Film School",
+   "date": "2026-12-04T19:30:03+00:00",
+   "summary": "Chris Columbus is one of those directors who's been around my whole life and has kind of taken me through it with his films. From the fun adventures of the 80s and 90s…",
+   "img": "https://nofilmschool.com/media-library/examples-of-the-innocent-child-archetype.png?id=34060085&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The Verge’s 2026 holiday gift guide",
+   "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+   "source": "The Verge",
+   "date": "2026-12-04T19:27:07+00:00",
+   "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "2026 DPReview Awards: Sony RX10 V earns honorable mention for Best Compact Camera",
+   "link": "https://www.dpreview.com/news/2026-awards-best-compact-honorable-mention/",
+   "source": "DPReview",
+   "date": "2026-12-04T19:19:49+00:00",
+   "summary": "It only does everything.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-BEST-COMPACT-CAMERA-HONORABLE-MENTION.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Cinema Film for Your 35mm Camera: A Deep Dive into the Candido Collective",
+   "link": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
+   "source": "PetaPixel",
+   "date": "2026-12-04T19:03:22+00:00",
+   "summary": "With this review, we are bringing the series of color negative films from the Candido Collective into our library of film reviews. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/The-Candido-Collective-Film-Makes-Kodak-Vision3-Affordable-and-Accessible.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "These New Clamp-On Matte Boxes Can Help Save Time and Streamline Light Control on Set",
+   "link": "https://nofilmschool.com/nisi-jetmag-pro-matte-box-kit",
+   "source": "No Film School",
+   "date": "2026-12-04T19:00:02+00:00",
+   "summary": "Who doesn’t want to work faster and more efficiently on set? After all, time is money. And money buys you more things like these cool new JetMag Pro Matte Box Kits from…",
+   "img": "https://nofilmschool.com/media-library/a-person-holds-a-professional-video-camera-inside-a-modern-glass-atrium.jpg?id=68829430&width=980",
+   "cat": "Cameras"
+  },
   {
    "title": "Ricoh has a warning for anyone looking to hack its cameras",
    "link": "https://www.dpreview.com/news/ricoh-has-a-warning-for-anyone-looking-to-hack-its-cameras/",
@@ -15,8 +213,17 @@
    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "source": "TechCrunch",
    "date": "2026-12-04T18:52:15+00:00",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
    "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge",
+   "date": "2026-12-04T18:45:03+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
   },
   {
@@ -56,15 +263,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Grading Every Camera Maker: 2026 Final Review | The PetaPixel Podcast",
-   "link": "https://petapixel.com/2026/12/04/grading-every-camera-maker-2026-final-review-the-petapixel-podcast/",
-   "source": "PetaPixel",
-   "date": "2026-12-04T18:00:53+00:00",
-   "summary": "This week on The PetaPixel Podcast, Gordon Laing from ‪Cameralabs‬ joins to put pen to paper and judge every camera maker's final 2026 performance. It was a quiet year…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/grading-every-camera-maker-1600x840.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
    "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
    "source": "Search Engine Journal",
@@ -92,22 +290,13 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+   "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
    "source": "Search Engine Journal",
    "date": "2026-12-04T17:08:08+00:00",
-   "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org…",
+   "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "How Production Designer Neil Patel Built Milton Hershey’s World From Scratch",
-   "link": "https://nofilmschool.com/production-designer-neil-patel",
-   "source": "No Film School",
-   "date": "2026-12-04T17:00:02+00:00",
-   "summary": "When you're making any historical movie or TV show, you have to build a whole world that fits the memories of the people who lived through it and still works on the big…",
-   "img": "https://nofilmschool.com/media-library/production-designer-neil-patel.png?id=68823730&width=980",
-   "cat": "Cameras"
   },
   {
    "title": "From Drone Data to Asset Intelligence: Trevor Perrott, Co-Founder Censys Technologies on the Drone Radio Show!",
@@ -128,15 +317,6 @@
    "cat": "Drones"
   },
   {
-   "title": "The Michael Caine Performance That Should Have Won an Oscar",
-   "link": "https://nofilmschool.com/michael-caine-quiet-american-oscar",
-   "source": "No Film School",
-   "date": "2026-12-04T16:30:03+00:00",
-   "summary": "Michael Caine died on December 1st at the age of 93. His AP obituary leads with Alfie and Educating Rita . It lists four Best Actor nominations, the last for The Quiet…",
-   "img": "https://nofilmschool.com/media-library/an-older-man-stands-amid-a-cheering-crowd-with-people-clapping-and-raising-hats.jpg?id=68823230&width=980",
-   "cat": "Cameras"
-  },
-  {
    "title": "Drones, Air Taxis and Defense: Archer Acquisition Highlights a Converging Industry",
    "link": "https://dronelife.com/2026/12/04/archer-acquisition-drone-industry-consolidation/",
    "source": "DroneLife",
@@ -155,33 +335,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "Film Quote of the Day: The Other Great “Two Kinds” Line in The Good, the Bad and the Ugly",
-   "link": "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs",
-   "source": "No Film School",
-   "date": "2026-12-04T16:00:03+00:00",
-   "summary": "Sergio Leone’s 1966 masterpiece The Good, the Bad and the Ugly has so many famous quotes that it would be crazy to list them all here. So instead, I pick one almost…",
-   "img": "https://nofilmschool.com/media-library/the-good-the-bad-the-ugly-spurs.jpg?id=68826684&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-   "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-   "source": "The Verge",
-   "date": "2026-12-04T16:00:00+00:00",
-   "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "NASA Satellite Photo Reveals the Remarkable Grid Pattern Across America’s Great Plains",
-   "link": "https://petapixel.com/2026/12/04/nasa-satellite-photo-reveals-the-remarkable-grid-pattern-across-americas-great-plains/",
-   "source": "PetaPixel",
-   "date": "2026-12-04T15:37:26+00:00",
-   "summary": "A striking satellite image captured by NASA shows the distinctive checkerboard pattern of farmland that stretches across the Great Plains of the United States. [ Read…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Homestead-National-Park-NASA-Grid-View4.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
    "source": "Search Engine Journal",
@@ -189,24 +342,6 @@
    "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Jensen Huang’s testimony does not compute",
-   "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-   "source": "The Verge",
-   "date": "2026-12-04T15:03:43+00:00",
-   "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-   "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-04T15:01:58+00:00",
-   "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
@@ -218,69 +353,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "2026 DPReview Awards: Sigma 50-120mm F2.8 OS DC wins Best Zoom Lens",
-   "link": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens/",
-   "source": "DPReview",
-   "date": "2026-12-04T15:00:00+00:00",
-   "summary": "Sigma's surprisingly small 70-200mm equiv could have an impressively large impact for APS-C photographers",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-BEST-ZOOM-LENS-WINNER.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The 15 Best Camera Deals You Can Still Get",
-   "link": "https://petapixel.com/2026/12/04/the-15-best-camera-deals-you-can-still-get/",
-   "source": "PetaPixel",
-   "date": "2026-12-04T14:47:56+00:00",
-   "summary": "While it may be time to toss those Thanksgiving leftovers, several Black Friday and Cyber Monday camera deals are still worth grabbing. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-4-2026-PetaPixel-Cover.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "SmallRig Launches New Cages, Grips, and Accessories for the Fujifilm X-T6 and Nikon Z70",
-   "link": "https://petapixel.com/2026/12/04/smallrig-launches-new-cages-grips-and-accessories-for-the-fujifilm-x-t6-and-nikon-z70/",
-   "source": "PetaPixel",
-   "date": "2026-12-04T14:43:50+00:00",
-   "summary": "Fujifilm and Nikon each unveiled new high-end APS-C cameras this week, and SmallRig wasted no time unveiling new accessories for each, including camera cages, grips, and…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/N9拓展框L板-英文PC端_01.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-   "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-   "source": "TechCrunch",
-   "date": "2026-12-04T14:29:53+00:00",
-   "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Data centers and startups face big changes with new permitting bill",
-   "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-   "source": "TechCrunch",
-   "date": "2026-12-04T14:14:01+00:00",
-   "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Everything you need to know about the Fujifilm X-T6 in around 6 minutes",
-   "link": "https://www.dpreview.com/videos/everything-you-need-to-know-about-the-fujifilm-x-t6-in-around-6-minutes/",
-   "source": "DPReview",
-   "date": "2026-12-04T14:00:00+00:00",
-   "summary": "An overview of Fujifilm's latest enthusiast APS-C camera.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/gi_richard_butler_holding_fujifilm_x-t6.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The Kindle is finally a great gadget",
-   "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-   "source": "The Verge",
-   "date": "2026-12-04T14:00:00+00:00",
-   "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Godox Launches $90 iT32R Round-Head Mini Flash With Modular Camera Compatibility",
    "link": "https://petapixel.com/2026/12/04/godox-launches-90-it32r-round-head-mini-flash-with-modular-camera-compatibility/",
    "source": "PetaPixel",
@@ -288,15 +360,6 @@
    "summary": "Godox has announced the iT32R TTL Round Head Mini Flash, a compact 22Ws flash designed around a round head for more even illumination and natural-looking catchlights…",
    "img": "https://petapixel.com/assets/uploads/2026/12/Godox-iT32R-Round-Head-Mini-Flash-PetaPixel-Cover.jpg",
    "cat": "Audio and Light"
-  },
-  {
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "source": "The Verge",
-   "date": "2026-12-04T13:57:34+00:00",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
@@ -308,33 +371,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Valve’s canceled indie showcase has left some developers scrambling",
-   "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-   "source": "The Verge",
-   "date": "2026-12-04T13:00:00+00:00",
-   "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "source": "TechCrunch",
-   "date": "2026-12-04T13:00:00+00:00",
-   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "NASA Contractor Stole Moon Rover Wheel and Listed it for $2K on Facebook",
-   "link": "https://petapixel.com/2026/12/04/nasa-contractor-stole-moon-rover-wheel-and-listed-it-for-2k-on-facebook/",
-   "source": "PetaPixel",
-   "date": "2026-12-04T12:53:49+00:00",
-   "summary": "A former NASA contractor has pleaded guilty to stealing a wheel from the agency’s Volatiles Investigating Polar Exploration Rover (VIPER) and attempting to sell it…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/NASA-Contractor-Steals.-Wheeljpg.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Photographer Follows in Claude Monet’s Footsteps to Capture France’s Famous Cliffs",
    "link": "https://petapixel.com/2026/12/04/photographer-follows-in-claude-monets-footsteps-to-capture-frances-famous-cliffs/",
    "source": "PetaPixel",
@@ -342,24 +378,6 @@
    "summary": "A photographer has illuminated the famous cliffs of Étretat in France using drone-mounted lights, creating a series of nighttime images inspired by Claude Monet’s…",
    "img": "https://petapixel.com/assets/uploads/2026/12/monet-cliffs-feature-liam-man.jpg",
    "cat": "Drones"
-  },
-  {
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "source": "The Verge",
-   "date": "2026-12-04T12:00:00+00:00",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Googlebooks now let you remap Caps Lock",
-   "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-   "source": "The Verge",
-   "date": "2026-12-04T11:02:49+00:00",
-   "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
@@ -434,15 +452,6 @@
    "cat": "Drones"
   },
   {
-   "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
-   "link": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-03T15:00:20+00:00",
-   "summary": "Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree. The post Google, OpenAI, And Microsoft…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
    "title": "How to Grow Your Business With $5-a-Day Facebook and Instagram Ads",
    "link": "https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/",
    "source": "Social Media Examiner",
@@ -484,15 +493,6 @@
    "source": "DroneLife",
    "date": "2026-12-02T18:36:42+00:00",
    "summary": "Investment led by Harbert Growth Partners will support commercial drone operations, advanced air mobility, defense and public safety ANRA Technologies has secured $10.3…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Scaling U.S. Drone Manufacturing: The Quality Control Challenge",
-   "link": "https://dronelife.com/2026/12/02/weflo-drone-diagnostics-us-manufacturing/",
-   "source": "DroneLife",
-   "date": "2026-12-02T16:37:07+00:00",
-   "summary": "South Korean diagnostics specialist WEFLO opens a California service hub to support automated testing and quality assurance for U.S. defense drone manufacturers. As U.S…",
    "img": "",
    "cat": "Drones"
   },
