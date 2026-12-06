@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-05T18:39:25.452936+00:00",
+ "updated": "2026-12-06T00:44:14.028378+00:00",
  "items": [
+  {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "date": "2026-12-05T22:46:47+00:00",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "RED Control App Now Supports the Nikon ZR – Live View, Focus and Iris Control, Anamorphic De-Squeeze",
+   "link": "https://www.cined.com/red-control-app-nikon-zr-support-live-view-focus-iris-control-anamorphic-de-squeeze/",
+   "source": "CineD",
+   "date": "2026-12-05T21:55:27+00:00",
+   "summary": "RED has just updated its RED Control and RED Control Pro apps with support for the Nikon ZR. Connect the camera over USB or Wi-Fi, and you get live view, LUTs, framing…",
+   "img": "https://www.cined.com/content/uploads/2026/12/red-control-app-nikon-zr-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Yo, one of the most pointless apps ever, is back",
+   "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+   "source": "The Verge",
+   "date": "2026-12-05T20:55:57+00:00",
+   "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Fortnite launches its ‘next era’ with a new way to play",
+   "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+   "source": "The Verge",
+   "date": "2026-12-05T20:33:04+00:00",
+   "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch",
+   "date": "2026-12-05T20:22:40+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "date": "2026-12-05T19:49:32+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "date": "2026-12-05T18:51:03+00:00",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
    "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
@@ -164,15 +227,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "A great new app for saving almost anything",
-   "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-   "source": "The Verge",
-   "date": "2026-12-05T13:00:00+00:00",
-   "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "A Chinese office-space company just bet $135M on US drones",
    "link": "https://dronedj.com/2026/12/04/aero-velocity-ucommune-drone-us/",
    "source": "DroneDJ",
@@ -189,51 +243,6 @@
    "summary": "DJI’s newest enterprise drone hasn’t been on the market for long, but it’s already getting a firmware upgrade that makes it more useful for some of the toughest aerial…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/dji-matrice-5t-drone-firmware.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch",
-   "date": "2026-12-05T01:29:08+00:00",
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch",
-   "date": "2026-12-05T00:14:47+00:00",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-   "source": "The Verge",
-   "date": "2026-12-04T23:32:35+00:00",
-   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "source": "The Verge",
-   "date": "2026-12-04T22:57:28+00:00",
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Drugs aren’t good for everyone",
-   "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-   "source": "The Verge",
-   "date": "2026-12-04T22:57:14+00:00",
-   "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Just Send the Email: How a Micro-Budget Film Made It to Criterion",
@@ -299,15 +308,6 @@
    "cat": "Drones"
   },
   {
-   "title": "We answered Reddit’s Fujifilm X-T6 questions on autofocus, buffer depth and upgrading",
-   "link": "https://www.dpreview.com/articles/we-answered-reddits-fujifilm-x-t6-questions-on-autofocus-buffer-depth-and-upgrading/",
-   "source": "DPReview",
-   "date": "2026-12-04T19:58:02+00:00",
-   "summary": "Richard Butler, who reviewed the Fujifilm X-T6, answers your questions on the r/Cameras subreddit today.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm-X-T6-Reddit-AMA-Studio-Shot-no-ama-circle-square.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
    "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
    "source": "Search Engine Journal",
@@ -317,11 +317,11 @@
    "cat": "Marketing"
   },
   {
-   "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+   "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
    "source": "Search Engine Journal",
    "date": "2026-12-04T17:08:08+00:00",
-   "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema…",
+   "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains…",
    "img": "",
    "cat": "Marketing"
   },
