@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-06T18:36:39.411084+00:00",
+ "updated": "2026-12-07T00:44:05.213377+00:00",
  "items": [
+  {
+   "title": "IronGlass RED P Limited Edition Grows to Six Soviet Lenses – Jupiter-3 50mm T1.6, Helios-40 85mm T1.6 and Tair-11 135mm T2.9",
+   "link": "https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses/",
+   "source": "CineD",
+   "date": "2026-12-06T22:39:12+00:00",
+   "summary": "IronGlass has expanded its RED P Limited Edition from three to six rehoused Soviet primes. The new JUPITER-3 50mm T1.6, HELIOS-40 85mm T1.6 and TAIR-11 135mm T2.9 join…",
+   "img": "https://www.cined.com/content/uploads/2026/12/ironglass-red-p-limited-edition-six-lens-set-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "date": "2026-12-06T21:42:49+00:00",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+   "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-06T21:33:11+00:00",
+   "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch",
+   "date": "2026-12-06T21:03:40+00:00",
+   "summary": "This was probably inevitable.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "date": "2026-12-06T20:29:22+00:00",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Motorola Signature 27 Camera and Video Features – Sony LYTIA L910 With LOFIC, 8K Recording, 200MP Periscope",
+   "link": "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope/",
+   "source": "CineD",
+   "date": "2026-12-06T20:21:39+00:00",
+   "summary": "Motorola’s new flagship phone, the Signature 27, comes with a camera system that is clearly pitched at people who shoot, not only scroll. A 50MP Sony LYTIA L910 main…",
+   "img": "https://www.cined.com/content/uploads/2026/12/motorola-signature-27-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge",
+   "date": "2026-12-06T19:11:59+00:00",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Asus ProArt 16 Review: The Spark Photographers on Windows Needed",
+   "link": "https://petapixel.com/2026/12/06/asus-proart-16-review-the-spark-photographers-on-windows-needed/",
+   "source": "PetaPixel",
+   "date": "2026-12-06T19:00:04+00:00",
+   "summary": "Two things stand out about the Asus ProArt P16 right away: loads of memory and an NVIDIA RTX Spark N1X Arm-based chip that pulls it all together. That chip combines the…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Asus-ProArt-P16-hero.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "The uncredited father of the CD has died",
    "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
@@ -182,42 +254,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "source": "TechCrunch",
-   "date": "2026-12-05T20:22:40+00:00",
-   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source": "The Verge",
-   "date": "2026-12-05T19:49:32+00:00",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source": "TechCrunch",
-   "date": "2026-12-05T18:51:03+00:00",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-   "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-   "source": "TechCrunch",
-   "date": "2026-12-05T17:00:00+00:00",
-   "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "DJI Mimo update makes editing camera footage a one-tap affair",
    "link": "https://dronedj.com/2026/12/05/new-dji-mimo-app-update/",
    "source": "DroneDJ",
@@ -233,33 +269,6 @@
    "date": "2026-12-05T15:00:32+00:00",
    "summary": "BenQ's $700 Creative Pro PD2732U is built for photographers. This affordable, 27-inch 4K monitor promises wide-gamut color, out-of-the-box factory calibration, and…",
    "img": "https://petapixel.com/assets/uploads/2026/10/BenQ-PD2732U-27-4K-Professional-Monitor-PetaPixel-Cover.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The DPReview team reacts to some of the year’s biggest camera launches",
-   "link": "https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches/",
-   "source": "DPReview",
-   "date": "2026-12-05T15:00:00+00:00",
-   "summary": "The industry had a bit of a quiet year, but there were some buzzer-beaters.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_X-T6_rear_screen.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "2026 DPReview Awards: Sony a7R VI earns Honorable Mention for Best Enthusiast / High-end Camera",
-   "link": "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7r-vi-earns-honorable-mention-for-best-enthusiast-high-end-camera/",
-   "source": "DPReview",
-   "date": "2026-12-05T14:00:00+00:00",
-   "summary": "Sony's high-res camera expanded its capabilities without compromising its existing strengths",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-BEST-ENTHUSIAST-HONORABLE-MENTION.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The rewind: Get caught up on one of the craziest weeks of camera launches this year",
-   "link": "https://www.dpreview.com/news/december-5-2026-camera-roundup-week-x-t6-z70-leica-q3-43-monochrom/",
-   "source": "DPReview",
-   "date": "2026-12-05T14:00:00+00:00",
-   "summary": "It was a busy week at DPReview. Here's what you may have missed",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/pi_nikon_z70_in_hand_from_front-16x9-1.jpg",
    "cat": "Cameras"
   },
   {
@@ -394,15 +403,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-04T02:24:36+00:00",
    "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google’s Core…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
-   "link": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-03T20:00:57+00:00",
-   "summary": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. The post Your AI Shopping Assistant Chooses…",
    "img": "",
    "cat": "Marketing"
   },
