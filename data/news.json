@@ -1,95 +1,383 @@
 {
- "updated": "2026-12-16T12:38:02.006278+00:00",
+ "updated": "2026-12-16T18:29:00.332812+00:00",
  "items": [
   {
-   "title": "NANLUX BE Mount Projection Attachment 25°–50° Introduced – Zoom Optics, B-Size Gobos and Offset Yoke",
-   "link": "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/",
-   "source": "CineD",
-   "date": "2026-12-16T12:01:04+00:00",
-   "summary": "NANLUX has introduced the BE Mount Projection Attachment 25°–50°, a zoom projection optic designed for the Evoke 600C that also fits Bowens-mount fixtures rated at 800W…",
-   "img": "https://www.cined.com/content/uploads/2026/12/NANLUX-BE-Mount-Projection-Attachment_1920x1080-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "source": "The Verge",
-   "date": "2026-12-16T12:00:00+00:00",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "date": "2026-12-16T18:20:59+00:00",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
   },
   {
-   "title": "Detroit can’t hide from Chinese cars forever",
-   "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+   "title": "Timex Is Selling You the Idea of an Analog Life Using AI Slop",
+   "link": "https://petapixel.com/2026/12/16/timex-is-selling-you-the-idea-of-an-analog-life-using-ai-slop/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T18:00:36+00:00",
+   "summary": "In a move dripping with irony, global watch brand Timex has launched a new \"Analog Life\" campaign that is anything but analog and looks to instead be nearly entirely…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/timex-ai-slop-header.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Integrated Marketing Starts With One Market Story – Most Teams Skip It",
+   "link": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T18:00:00+00:00",
+   "summary": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Even Apple can’t make ‘health age’ a good idea",
+   "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
    "source": "The Verge",
-   "date": "2026-12-16T12:00:00+00:00",
-   "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "date": "2026-12-16T18:00:00+00:00",
+   "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
   },
   {
-   "title": "There’s a DSLR Camera in GTA VI – Here’s How You Get It",
-   "link": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
-   "source": "PetaPixel",
-   "date": "2026-12-16T11:46:46+00:00",
-   "summary": "Grand Theft Auto VI is one of the largest, most complex, and most richly textured games that's ever been released, and even though it's been out for almost a month now…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Camera-GTA-6.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Man Arrested for Sharing AI Image That Prompted University Lockdown",
-   "link": "https://petapixel.com/2026/12/16/man-arrested-for-sharing-ai-image-that-prompted-university-lockdown/",
-   "source": "PetaPixel",
-   "date": "2026-12-16T10:47:39+00:00",
-   "summary": "A man has been arrested for sharing an AI-generated image of a person with a rifle that led to the lockdown of a U.S. university last month. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/university-lockdown-ai-image.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "FUJIFILM XF Lens Firmware 1.10 Released – Smoother Linear Focus Ring on the X-T6",
-   "link": "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
-   "source": "CineD",
-   "date": "2026-12-16T10:13:38+00:00",
-   "summary": "FUJIFILM has just released firmware version 1.10 for four XF lenses: the XF150-600mmF5.6-8 R LM OIS WR, XF56mmF1.2 R WR, XF50mmF1.0 R WR and XF23mmF2.8 R WR. All four…",
-   "img": "https://www.cined.com/content/uploads/2026/12/fujifilm-lens-firmware-1-10-x-t6-linear-focus-featured-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "LUMIX S9 Firmware Mod Adds Internal ProRes and Full-Frame Open Gate at 100p",
-   "link": "https://www.cined.com/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p/",
-   "source": "CineD",
-   "date": "2026-12-16T09:27:26+00:00",
-   "summary": "An open-source project called lumix-s9-mod puts ProRes 422 and ProRes 422 HQ into the menu of the Panasonic LUMIX S9, a camera that never had ProRes. It also adds 200 to…",
-   "img": "https://www.cined.com/content/uploads/2026/12/lumix-s9-firmware-mod-prores-open-gate-featured-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
-   "link": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/",
-   "source": "CineD",
-   "date": "2026-12-16T07:57:34+00:00",
-   "summary": "Kling AI has just released Kling 4.5 Preview, and the headline number is 45 seconds of video with sound in a single generation. The update also brings a cheaper 480p…",
-   "img": "https://www.cined.com/content/uploads/2026/12/kling-4-5-preview-featured-dominoes-kling-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-   "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "source": "TechCrunch",
-   "date": "2026-12-16T06:45:18+00:00",
-   "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+   "date": "2026-12-16T18:00:00+00:00",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "img": "",
    "cat": "Tech and AI"
   },
   {
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
    "source": "TechCrunch",
-   "date": "2026-12-16T03:42:00+00:00",
-   "summary": "Muse app will be available only on iOS in India at launch",
+   "date": "2026-12-16T17:39:53+00:00",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
    "img": "",
    "cat": "Tech and AI"
+  },
+  {
+   "title": "Godox’s Compact $49 Thermal Printer Prints Stickers, Labels, and More",
+   "link": "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T17:37:40+00:00",
+   "summary": "Godox is expanding beyond lighting with the P300, a compact black-and-white thermal printer designed to turn smartphone photos into physical prints, stickers, and…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Godox-P300-Black-White-Thermal-Instant-Printer-PetaPixel-Cover.jpg",
+   "cat": "Audio and Light"
+  },
+  {
+   "title": "Adobe Announces New Options for Working (or Not Working) With AI Across Creative Cloud",
+   "link": "https://nofilmschool.com/adobe-generative-ai-choice",
+   "source": "No Film School",
+   "date": "2026-12-16T17:30:02+00:00",
+   "summary": "When we covered Adobe MAX this year , we were reminded once again that the biggest trend in creative media is, of course, AI. It’s everywhere, and it touches pretty much…",
+   "img": "https://nofilmschool.com/media-library/woman-wearing-headphones-and-a-blue-jacket-against-a-red-wall-with-a-checked-enable-generative-ai-features-setting.webp?id=68941665&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+   "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "source": "The Verge",
+   "date": "2026-12-16T17:26:06+00:00",
+   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+   "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T17:17:57+00:00",
+   "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Blackmagic Camera for iOS is Now Ready for Ambisonic Audio and Direct Live Streaming",
+   "link": "https://nofilmschool.com/blackmagic-camera-for-ios-update-3-6",
+   "source": "No Film School",
+   "date": "2026-12-16T17:00:02+00:00",
+   "summary": "Over the past few years, Blackmagic Design’s popular camera app for iOS has been a top option for those looking to unlock digital film camera controls and…",
+   "img": "https://nofilmschool.com/media-library/hands-operate-a-phone-based-thermal-imaging-camera-aimed-at-a-person-in-a-forest.jpg?id=68941484&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events",
+   "link": "https://petapixel.com/2026/12/16/how-two-producers-run-multiple-obsbot-cameras-at-live-events/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T16:57:19+00:00",
+   "summary": "Director and producer Cade Hannan had three jobs at a recent conference in London. The presentations in the main hall needed to be filmed from several angles. During…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/OBSBOT-Cover-Image.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T16:53:11+00:00",
+   "summary": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google’s December Core Update Rolling…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge",
+   "date": "2026-12-16T16:33:19+00:00",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "5 Writing Tips to Actually Finish Your Script in the New Year",
+   "link": "https://nofilmschool.com/writing-tips-finish-your-script",
+   "source": "No Film School",
+   "date": "2026-12-16T16:30:03+00:00",
+   "summary": "Every December, writers buy a fresh Moleskine, download shiny new screenwriting software , and swear that in the new year we'll wake early and crank out five pages every…",
+   "img": "https://nofilmschool.com/media-library/writing-tips-to-actually-finish-your-script.jpg?id=34054296&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Global Ordnance Holdings Acquires AG3 Labs",
+   "link": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
+   "source": "DroneLife",
+   "date": "2026-12-16T16:29:47+00:00",
+   "summary": "The deal brings U.S.-built attritable aircraft, swarm software and mesh networking to the Tampa-based defense manufacturer. Global Ordnance Holdings (GOH) has acquired…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Where the Money Is Going: What December’s Drone Investments Tell Us About 2027",
+   "link": "https://dronelife.com/2026/12/16/drone-industry-investment-outlook-2027/",
+   "source": "DroneLife",
+   "date": "2026-12-16T16:25:18+00:00",
+   "summary": "Recent financing announcements highlight an increasingly sophisticated drone economy, with investment opportunities ranging from specialized technology to commercial…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Canon G7 X III and Fujifilm X100VI crash Lensrentals’ 2026 top 20",
+   "link": "https://www.dpreview.com/news/canon-g7-x-iii-and-fujifilm-x100vi-crash-lensrentals-2026-top-20/",
+   "source": "DPReview",
+   "date": "2026-12-16T16:19:53+00:00",
+   "summary": "Hard-to-get compacts and enthusiast-grade ILCs make up a good chunk of the cameras list, while it's high-end workhorses across the board on the lens side",
+   "img": "https://www.dpreview.com/wp-content/uploads/2013/02/4301209158-canon_eos_r6ii_in_hand_top.jpeg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Google Patent Application Describes 3D Flight Maps Built From LiDAR Scans",
+   "link": "https://dronelife.com/2026/12/16/google-patent-application-describes-3d-flight-maps-built-from-lidar-scans/",
+   "source": "DroneLife",
+   "date": "2026-12-16T16:13:35+00:00",
+   "summary": "The filing outlines a voxel-based map of unoccupied airspace that a routing system could use to plan drone paths around buildings, trees and power lines. A newly…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+   "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T16:03:47+00:00",
+   "summary": "That can fund a lot of nuclear weapons.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T16:03:28+00:00",
+   "summary": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes",
+   "link": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T16:00:30+00:00",
+   "summary": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "This Single Scene Makes ‘The Hobbit’ Worth Revisiting 14 Years Later",
+   "link": "https://nofilmschool.com/best-scenes-from-the-hobbit",
+   "source": "No Film School",
+   "date": "2026-12-16T16:00:03+00:00",
+   "summary": "I am a massive fan of The Lord of the Rings and everything around it. So when Peter Jackson returned with the Hobbit movies, it made my day. These movies faced the…",
+   "img": "https://nofilmschool.com/media-library/the-hobbit.jpg?id=68925989&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+   "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+   "source": "The Verge",
+   "date": "2026-12-16T16:00:00+00:00",
+   "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Tesco and Wing Plan UK Drone Delivery Trial, Awaiting Local Planning Approval",
+   "link": "https://dronelife.com/2026/12/16/tesco-wing-uk-drone-delivery-trial/",
+   "source": "DroneLife",
+   "date": "2026-12-16T15:56:44+00:00",
+   "summary": "Britain’s largest supermarket chain looks to the skies for grocery delivery, but local planning permission remains a hurdle. Tesco, the UK’s largest supermarket chain…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T15:54:58+00:00",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge",
+   "date": "2026-12-16T15:45:27+00:00",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+   "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T15:43:42+00:00",
+   "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T15:34:04+00:00",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Flying Over Water: The Overlooked Risk in Commercial Drone Operations",
+   "link": "https://dronelife.com/2026/12/16/drone-water-recovery-commercial-operations/",
+   "source": "DroneLife",
+   "date": "2026-12-16T15:17:22+00:00",
+   "summary": "As commercial drones grow larger and carry more valuable payloads, aircraft recovery deserves a place in operational risk management. From offshore infrastructure…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T15:15:05+00:00",
+   "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+   "link": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T15:08:09+00:00",
+   "summary": "In response to growing demands from photographers and organizations, Adobe has introduced a new setting in Lightroom and Photoshop that lets users turn off all…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/GenAI_Setting_Hero.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Ready for the Next 911 Call: BRINC Introduces Robotic Battery Swapping",
+   "link": "https://dronelife.com/2026/12/16/drone-battery-swapping-brinc-roboswap/",
+   "source": "DroneLife",
+   "date": "2026-12-16T15:02:09+00:00",
+   "summary": "New RoboSwap technology enables battery exchanges in under 90 seconds and up to 96% flight uptime, with a free upgrade for existing BRINC DFR customers. Seattle-based…",
+   "img": "",
+   "cat": "Drones"
+  },
+  {
+   "title": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
+   "link": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T14:54:03+00:00",
+   "summary": "A security researcher has discovered a vulnerability in the Sony a7 IV that allows its C2PA authentication keys to be extracted in seconds. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Sony-a7-iv.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T14:00:45+00:00",
+   "summary": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Cartoni HyperRoll Review – A Compact & Versatile Wheeled Camera Platform",
+   "link": "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/",
+   "source": "CineD",
+   "date": "2026-12-16T14:00:17+00:00",
+   "summary": "The Cartoni HyperRoll is a new, compact, and versatile wheeled camera platform. It attaches to the camera cage via NATO rails, with independently adjustable wheels…",
+   "img": "https://www.cined.com/content/uploads/2026/07/Cartoni-hyperroll-featured3-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
+   "link": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
+   "source": "DPReview",
+   "date": "2026-12-16T14:00:00+00:00",
+   "summary": "There's a new setting that makes it easy to not use generative AI in apps increasingly full of it.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m_gi_the_blue_logos_for_adobe_lightroom_and_photoshop_are_on_a_blue_gradient_background.jpeg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "We dug into Fujifilm X-T6 autofocus with over 2000 shots, and think we’ve discovered why reviews disagree",
+   "link": "https://www.dpreview.com/news/we-dug-into-fujifilm-x-t6-autofocus-with-over-2000-shots-and-think-weve-discovered-why-reviews-disagree/",
+   "source": "DPReview",
+   "date": "2026-12-16T14:00:00+00:00",
+   "summary": "Additional testing ups our hit-rate, and our assessment of the camera.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_X-T6_rear_screen.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Michigan Sues Meta Over Profits From Scam Ads on Facebook and Instagram",
+   "link": "https://petapixel.com/2026/12/16/michigan-sues-meta-over-profits-from-scam-ads-on-facebook-and-instagram/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T13:36:34+00:00",
+   "summary": "Michigan has sued Meta, accusing the company of knowingly profiting from scam ads on Facebook and Instagram, while misleading users about its efforts to tackle fraud. […",
+   "img": "https://petapixel.com/assets/uploads/2026/08/meta-fine-new-mexico-child-safety.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
+   "link": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T13:16:20+00:00",
+   "summary": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Zendaya Sends Price of Little-Known Canon Film Camera Soaring After Vogue Video",
+   "link": "https://petapixel.com/2026/12/16/zendaya-sends-price-of-little-known-canon-film-camera-soaring-after-vogue-video/",
+   "source": "PetaPixel",
+   "date": "2026-12-16T13:05:10+00:00",
+   "summary": "Last week, the price of a Canon Photura was roughly $50. Now it's closer to $500 on eBay. Why the massive markup? Zendaya carries one around in her Louis Vuitton bag. […",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Canon-Photura-Zendaya.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
+   "link": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T13:00:16+00:00",
+   "summary": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don’t Turn Off Paid…",
+   "img": "",
+   "cat": "Marketing"
   },
   {
    "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
@@ -99,177 +387,6 @@
    "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Sky blue is the future of LG’s RGB LED TVs",
-   "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-   "source": "The Verge",
-   "date": "2026-12-16T01:00:00+00:00",
-   "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-   "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-   "source": "TechCrunch",
-   "date": "2026-12-16T00:30:00+00:00",
-   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-   "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-   "source": "TechCrunch",
-   "date": "2026-12-16T00:28:40+00:00",
-   "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T23:48:41+00:00",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T23:35:00+00:00",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "OM System in 2026: We Need More Than This",
-   "link": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/",
-   "source": "PetaPixel",
-   "date": "2026-12-15T22:30:44+00:00",
-   "summary": "OM System had a very quiet year. In fairness, the one new camera the company released is worth celebrating, but is one new camera enough? I think not. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/om-system-recap-featured-2026-1600x840.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "DaVinci Resolve is now an even more powerful photo tool for Nikon shooters",
-   "link": "https://www.dpreview.com/news/davinci-resolve-is-now-an-even-more-powerful-photo-tool-for-nikon-shooters/",
-   "source": "DPReview",
-   "date": "2026-12-15T22:30:00+00:00",
-   "summary": "The latest update adds tethered shooting support for several Nikon cameras, though only if you have the paid version.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m-gi-blackmagic-resolve-nikon-logos-16x9-Lead-1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Is 'The Hunt for Gollum' Trailer \"T1.4 Slop\"?",
-   "link": "https://nofilmschool.com/hunt-for-gollum-teaser-slop",
-   "source": "No Film School",
-   "date": "2026-12-15T22:00:03+00:00",
-   "summary": "Hobbits, time to celebrate. Warner Bros. has posted a teaser for The Hunt for Gollum to YouTube, a year ahead of the film's Dec. 17, 2027, release. But unfortunately…",
-   "img": "https://nofilmschool.com/media-library/long-haired-archer-with-a-quiver-gently-touches-another-person-in-warm-sunset-light.jpg?id=68935924&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "NASA burns up retired Nikon DSLRs in Earth’s atmosphere rather than return them",
-   "link": "https://www.dpreview.com/news/nasa-burns-up-retired-nikon-dslrs-in-earths-atmosphere-rather-than-return-them/",
-   "source": "DPReview",
-   "date": "2026-12-15T21:51:16+00:00",
-   "summary": "Astronaut Don Pettit says return cargo space on the ISS is too limited for cameras, so retired bodies go out on a disposable cargo craft.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/E-NASA-pettit-thai-aurora-16x9-Lead-1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "10 Gifts for Photographers Under $100 That Beat a Lens Mug",
-   "link": "https://petapixel.com/2026/12/15/10-gifts-for-photographers-under-100-that-beat-a-lens-mug/",
-   "source": "PetaPixel",
-   "date": "2026-12-15T21:47:42+00:00",
-   "summary": "Every photographer knows the lens-shaped coffee mug. At some point, it becomes an unofficial rite of passage, whether they actually wanted one or not. Yet there are far…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Holiday-Gift-Guide-2026-PetaPixel-Cover.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Gemini’s computer use is now free on Mac",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "source": "The Verge",
-   "date": "2026-12-15T21:45:14+00:00",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T21:34:10+00:00",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "How Composer Dylann Miller Used Horror Techniques to Score the Myanmar Documentary 'White Tiger Column'",
-   "link": "https://nofilmschool.com/composer-dylann-miller",
-   "source": "No Film School",
-   "date": "2026-12-15T21:30:03+00:00",
-   "summary": "If scoring a documentary about young people taking up arms against a military coup sounds intense...that's because it very much is. So how do you find the drama without…",
-   "img": "https://nofilmschool.com/media-library/composer-dylann-miller.jpg?id=68892701&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Insta360’s Toast puts your photos on a palm-sized, six-color E Ink frame",
-   "link": "https://www.dpreview.com/news/insta360-announces-toast-a-take-anywhere-e-ink-photo-frame/",
-   "source": "DPReview",
-   "date": "2026-12-15T21:24:58+00:00",
-   "summary": "The $74.99 frame claims up to 195 days per charge and can receive photos remotely, making it as much for sharing with family as for your own desk.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Insta360-Toast-portable-picture-frame-16x9-Lead-1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge",
-   "date": "2026-12-15T21:09:49+00:00",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "'You Can See Everything' Ditched Cinema Lenses to Catch... Everything",
-   "link": "https://nofilmschool.com/you-can-see-everything-cinematography",
-   "source": "No Film School",
-   "date": "2026-12-15T21:00:03+00:00",
-   "summary": "Have you ever started a project determined to have it look one way, with specific tools in mind, only to realize that your approach is not going to work at all and you…",
-   "img": "https://nofilmschool.com/media-library/close-up-of-a-dark-haired-man-smiling-softly-at-a-woman-in-the-foreground.jpg?id=68935183&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "source": "TechCrunch",
-   "date": "2026-12-15T20:49:47+00:00",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-   "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-   "source": "The Verge",
-   "date": "2026-12-15T20:30:00+00:00",
-   "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "RØDE NTH-50 Wireless Headphones Review: Mostly Hits the High Notes",
-   "link": "https://petapixel.com/2026/12/15/rode-nth-50-wireless-headphones-review-mostly-hits-the-high-notes/",
-   "source": "PetaPixel",
-   "date": "2026-12-15T20:14:25+00:00",
-   "summary": "These days, RØDE is most well known for its wireless lav microphones, which are among the best in the industry, but for the past several years my favorite product from…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/RODE-NTH-50-Wireless-Headphones-Review-Mostly-Hits-the-High-Notes.jpg",
-   "cat": "Audio and Light"
   },
   {
    "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
@@ -286,15 +403,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-15T18:20:04+00:00",
    "summary": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left. The post Google Will Turn On Image Fixes In…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic",
-   "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-15T18:00:35+00:00",
-   "summary": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists. The post Cloudflare Will Tell AI Services…",
    "img": "",
    "cat": "Marketing"
   },
@@ -353,33 +461,6 @@
    "cat": "Drones"
   },
   {
-   "title": "Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console via @sejournal, @ClaraSoteras",
-   "link": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-15T15:00:59+00:00",
-   "summary": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics. The post Google Search Profiles Go Worldwide…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-15T13:00:25+00:00",
-   "summary": "Nobody on most marketing teams owns AI search visibility. Jason Shafton explains how to fix that without adding headcount or abandoning SEO. The post Who Owns AI Search…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework via @sejournal, @martinibuster",
-   "link": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-15T12:05:38+00:00",
-   "summary": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
    "title": "Creating AI Quality Review Agents for Better Results With Less Effort",
    "link": "https://www.socialmediaexaminer.com/creating-ai-quality-review-agents-for-better-results-with-less-effort/",
    "source": "Social Media Examiner",
@@ -407,92 +488,11 @@
    "cat": "Drones"
   },
   {
-   "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-15T00:24:26+00:00",
-   "summary": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell",
-   "link": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-14T21:43:42+00:00",
-   "summary": "A weekly search report can save time without showing who made a buyer’s shortlist. Conductor’s Shannon Vize & AJ Kieffer explained which signals filled gaps. The post…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Google AI Mode Got 2027 Ad Forecasts Mostly Right – It Missed A 6.8% To 15% Spread via @sejournal, @gregjarboe",
-   "link": "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-14T20:00:37+00:00",
-   "summary": "Google AI Mode misses context in the ad forecasts that can change how much of your 2027 PPC budget you put toward testing AI search. The post Google AI Mode Got 2027 Ad…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
    "title": "Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data",
    "link": "https://dronelife.com/2026/12/14/drone-inspection-data-power-grid-cybersecurity/",
    "source": "DroneLife",
    "date": "2026-12-14T18:01:54+00:00",
    "summary": "Buzz Solutions explains how it secures sensitive infrastructure data while using AI to identify equipment failures and wildfire risks. by DRONELIFE Features Editor Jim…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?",
-   "link": "https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/",
-   "source": "DroneLife",
-   "date": "2026-12-14T17:46:36+00:00",
-   "summary": "New state report shows 77% growth in drone and component manufacturers as Michigan positions its industrial base to meet rising demand for American-made drones. Federal…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Portland Halts New Drone Delivery Hubs, Highlighting a Growing Challenge for the Industry",
-   "link": "https://dronelife.com/2026/12/14/portland-drone-delivery-moratorium/",
-   "source": "DroneLife",
-   "date": "2026-12-14T17:12:56+00:00",
-   "summary": "The city’s 120-day moratorium highlights the role of local zoning regulations in the expansion of commercial drone delivery. As commercial drone delivery expands across…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "From Military Logistics to Wildfire Response: Autonomous Black Hawks Take on Firefighting",
-   "link": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/",
-   "source": "DroneLife",
-   "date": "2026-12-11T14:45:11+00:00",
-   "summary": "Texas A&M University System and Near Earth Autonomy are bringing military autonomous flight technology to civilian firefighting. The partnership will develop and field…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "Who Should Have the Authority to Stop Drones? Industry Makes Its Case to Congress",
-   "link": "https://dronelife.com/2026/12/11/congress-counter-drone-authority-critical-infrastructure/",
-   "source": "DroneLife",
-   "date": "2026-12-11T14:33:05+00:00",
-   "summary": "Congressional hearing examines expanding counter-drone authority to critical infrastructure operators, airports and ports. The next major expansion of U.S. counter-drone…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "The Price of American Drone Dominance: Is the Industry Running Out of Runway? DRONELIFE Exclusive Op-Ed",
-   "link": "https://dronelife.com/2026/12/11/american-drone-industry-outlook-2027/",
-   "source": "DroneLife",
-   "date": "2026-12-11T13:51:39+00:00",
-   "summary": "In this guest post from Airborne Response Corp’s Christopher Todd: How rising interest rates, accelerating consolidation, regulatory uncertainty and mounting investor…",
-   "img": "",
-   "cat": "Drones"
-  },
-  {
-   "title": "The Case for Hardware-Agnostic Drone Operations",
-   "link": "https://dronelife.com/2026/12/11/hardware-agnostic-drone-operations/",
-   "source": "DroneLife",
-   "date": "2026-12-11T13:30:38+00:00",
-   "summary": "As the commercial drone market evolves, separating aircraft purchasing decisions from operational software could give enterprises greater flexibility and protect…",
    "img": "",
    "cat": "Drones"
   },
