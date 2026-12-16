@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-16T00:54:11.609096+00:00",
+ "updated": "2026-12-16T06:37:35.196890+00:00",
  "items": [
+  {
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "source": "TechCrunch",
+   "date": "2026-12-16T03:42:00+00:00",
+   "summary": "Muse app will be available only on iOS in India at launch",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16T01:40:40+00:00",
+   "summary": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "source": "The Verge",
+   "date": "2026-12-16T01:00:00+00:00",
+   "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
   {
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
    "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
@@ -141,7 +168,7 @@
    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "source": "TechCrunch",
    "date": "2026-12-15T20:49:47+00:00",
-   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -236,15 +263,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Bluesky gets an edit button",
-   "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-   "source": "The Verge",
-   "date": "2026-12-15T19:15:36+00:00",
-   "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
    "source": "Search Engine Journal",
@@ -261,15 +279,6 @@
    "summary": "The Atlas Dual Reader can offload hundreds of gigabytes of photos and video in minutes.",
    "img": "https://www.dpreview.com/wp-content/uploads/2026/12/atlas-dual-cfx-a-sd-studio-16x9-Lead-1.jpg",
    "cat": "Cameras"
-  },
-  {
-   "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-   "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-15T19:04:36+00:00",
-   "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
@@ -421,15 +430,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-14T20:00:37+00:00",
    "summary": "Google AI Mode misses context in the ad forecasts that can change how much of your 2027 PPC budget you put toward testing AI search. The post Google AI Mode Got 2027 Ad…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-14T19:06:27+00:00",
-   "summary": "Vibe-coding platform sites passed Core Web Vitals far less often than similarly popular sites in Android field data. The post 4 In 5 Sites On Vibe-Coding Platforms Miss…",
    "img": "",
    "cat": "Marketing"
   },
