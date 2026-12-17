@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-17T00:34:22.376559+00:00",
+ "updated": "2026-12-17T06:38:06.022437+00:00",
  "items": [
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T04:53:24+00:00",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
+   "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
+   "source": "DPReview",
+   "date": "2026-12-17T01:55:58+00:00",
+   "summary": "It's designed to be mounted to a laptop or phone, no tape required.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m-pi-samsung-p7-wanderer-on-laptop-16x9-Lead-1-e1797472540957.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-17T01:36:10+00:00",
+   "summary": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google Rank Trackers…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T01:25:21+00:00",
+   "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T01:09:22+00:00",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -47,7 +92,7 @@
    "cat": "Marketing"
   },
   {
-   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
    "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
    "source": "TechCrunch",
    "date": "2026-12-16T22:40:04+00:00",
@@ -123,7 +168,7 @@
    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "source": "TechCrunch",
    "date": "2026-12-16T20:48:54+00:00",
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than…",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than…",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -133,24 +178,6 @@
    "source": "TechCrunch",
    "date": "2026-12-16T20:40:08+00:00",
    "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source": "TechCrunch",
-   "date": "2026-12-16T20:40:00+00:00",
-   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "source": "TechCrunch",
-   "date": "2026-12-16T20:38:07+00:00",
-   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -170,15 +197,6 @@
    "date": "2026-12-16T20:30:00+00:00",
    "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to…",
    "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-   "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-   "source": "TechCrunch",
-   "date": "2026-12-16T20:22:00+00:00",
-   "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-   "img": "",
    "cat": "Tech and AI"
   },
   {
@@ -317,15 +335,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events",
-   "link": "https://petapixel.com/2026/12/16/how-two-producers-run-multiple-obsbot-cameras-at-live-events/",
-   "source": "PetaPixel",
-   "date": "2026-12-16T16:57:19+00:00",
-   "summary": "Director and producer Cade Hannan had three jobs at a recent conference in London. The presentations in the main hall needed to be filmed from several angles. During…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/OBSBOT-Cover-Image.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
    "source": "Search Engine Journal",
@@ -412,15 +421,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-16T14:00:45+00:00",
    "summary": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
-   "link": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-16T13:16:20+00:00",
-   "summary": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on…",
    "img": "",
    "cat": "Marketing"
   },
