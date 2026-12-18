@@ -1,32 +1,176 @@
 {
- "updated": "2026-12-17T18:28:20.106428+00:00",
+ "updated": "2026-12-18T00:33:24.201502+00:00",
  "items": [
   {
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
    "source": "The Verge",
-   "date": "2026-12-17T18:12:25+00:00",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "date": "2026-12-17T23:52:44+00:00",
+   "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
   },
   {
-   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-   "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+   "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+   "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
    "source": "The Verge",
-   "date": "2026-12-17T18:12:00+00:00",
-   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "date": "2026-12-17T23:05:35+00:00",
+   "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
   },
   {
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "title": "Netflix will stream the World Cup in 2030 and 2034",
+   "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+   "source": "The Verge",
+   "date": "2026-12-17T23:04:20+00:00",
+   "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
    "source": "TechCrunch",
-   "date": "2026-12-17T18:09:35+00:00",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "date": "2026-12-17T22:55:45+00:00",
+   "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
    "img": "",
    "cat": "Tech and AI"
+  },
+  {
+   "title": "Build a Look Library You Can Reuse in Premiere",
+   "link": "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere",
+   "source": "No Film School",
+   "date": "2026-12-17T22:47:08+00:00",
+   "summary": "A good look is rarely the result of one control. It usually comes from a combination of decisions: the density of the contrast curve, the way color separates in the…",
+   "img": "https://nofilmschool.com/media-library/image.png?id=68926412&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T22:16:36+00:00",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+   "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+   "source": "The Verge",
+   "date": "2026-12-17T22:00:03+00:00",
+   "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge",
+   "date": "2026-12-17T21:56:23+00:00",
+   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T21:03:48+00:00",
+   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Sigma in 2026: How Does Sigma Keep Doing This?",
+   "link": "https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/",
+   "source": "PetaPixel",
+   "date": "2026-12-17T21:00:42+00:00",
+   "summary": "Sigma couldn't quite match its wildly prolific 2025 in terms of output, yet it still delivered an exceptional year. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/sigma-recap-2026-featured-1600x840.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "I’ve tested many Switch 2 controllers, and these are the best",
+   "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+   "source": "The Verge",
+   "date": "2026-12-17T21:00:00+00:00",
+   "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T20:58:38+00:00",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T20:52:29+00:00",
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "PGYTECH’s Take On the Smartphone Selfie Monitor Is Here and Costs $45",
+   "link": "https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45/",
+   "source": "PetaPixel",
+   "date": "2026-12-17T20:16:29+00:00",
+   "summary": "PGYTECH has introduced the MagLive Selfie Monitor, a $45 magnetic display that lets smartphone users frame selfies and videos using their phone's rear camera. [ Read…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/PGYTECH-MagLive-Selfie-Monitor-PetaPixel-Cover-1.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+   "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+   "source": "The Verge",
+   "date": "2026-12-17T20:15:00+00:00",
+   "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T19:55:41+00:00",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source": "TechCrunch",
+   "date": "2026-12-17T19:30:32+00:00",
+   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "All the Character Archetypes in 'The Lord of the Rings: The Return of the King'",
+   "link": "https://nofilmschool.com/rotk-character-archetypes",
+   "source": "No Film School",
+   "date": "2026-12-17T19:00:02+00:00",
+   "summary": "The final entry in The Lord of the Rings film trilogy came out on Dec. 17, 23 years ago today, a fact that seems almost impossible. The film went on to sweep all its…",
+   "img": "https://nofilmschool.com/media-library/a-long-haired-man-stares-over-a-sword-with-ghostly-figures-emerging-in-a-green-mist.jpg?id=68952565&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Check Out Vimeo’s 2026 Best of the Year Staff Picks Selections",
+   "link": "https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026",
+   "source": "No Film School",
+   "date": "2026-12-17T18:30:02+00:00",
+   "summary": "It must be the end of the year because we’re starting to see “best of” roundups drop. At this point, it’s a tradition that deserves a fresh cup of coffee and 15 to 30…",
+   "img": "https://nofilmschool.com/media-library/illustrated-vimeo-staff-pick-best-of-the-year-badge-surrounded-by-lush-jungle-foliage.png?id=68952044&width=980",
+   "cat": "Cameras"
   },
   {
    "title": "Why ‘Dune: Part Three’ Was Shot on 65mm Film Instead of Digital",
@@ -47,24 +191,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T18:00:31+00:00",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T18:00:08+00:00",
-   "summary": "Claude can also now live translate a conversation with another person",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Hasselblad’s New Flagship E-Series Lens Offers Fast Focusing and Large Aperture Support",
    "link": "https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566",
    "source": "No Film School",
@@ -72,15 +198,6 @@
    "summary": "If you’re looking for fast-focusing lens support, look no further than this enticing new lens option from Hasselblad. Set to be the company’s fastest XCD lens ever…",
    "img": "https://nofilmschool.com/media-library/hasselblad-camera-with-a-large-lens-on-a-wooden-table-beside-a-crystal-glass-and-books.png?id=68951917&width=980",
    "cat": "Cameras"
-  },
-  {
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T17:42:57+00:00",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "img": "",
-   "cat": "Tech and AI"
   },
   {
    "title": "Blackmagic Camera for Android Adds More Precise Tilta Nucleus Zoom Control and Other Updates",
@@ -92,15 +209,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T17:30:00+00:00",
-   "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "100 Contained Thriller & Single-Location Writing Prompts",
    "link": "https://nofilmschool.com/contained-single-location-writing-prompts",
    "source": "No Film School",
@@ -108,33 +216,6 @@
    "summary": "Aspiring writers always ask me the same question: \"How do I write something that gets bought and made?\" Now, if I had the answer, I'd be making a lot more money than I…",
    "img": "https://nofilmschool.com/media-library/contained-thriller-single-location-writing-prompts.jpg?id=34062246&width=980",
    "cat": "Cameras"
-  },
-  {
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T17:00:00+00:00",
-   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T17:00:00+00:00",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-   "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T16:57:03+00:00",
-   "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-   "img": "",
-   "cat": "Tech and AI"
   },
   {
    "title": "Police Are Wrongfully Arresting People Due to Flawed AI Facial Recognition",
@@ -146,21 +227,12 @@
    "cat": "Cameras"
   },
   {
-   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "source": "The Verge",
-   "date": "2026-12-17T16:32:31+00:00",
-   "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
    "link": "https://www.dpreview.com/archive/mathews-gear-of-the-year-a-convenient-iphone-17-pro-max/",
    "source": "DPReview",
    "date": "2026-12-17T16:30:57+00:00",
    "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/09/C-GN-Mathew-holding-cameras.jpg",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/20251010-A13I3183.jpg",
    "cat": "Cameras"
   },
   {
@@ -200,33 +272,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-   "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-   "source": "TechCrunch",
-   "date": "2026-12-17T16:00:00+00:00",
-   "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "The Halide camera app is now faster at capturing photos",
-   "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-   "source": "The Verge",
-   "date": "2026-12-17T15:50:56+00:00",
-   "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-   "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-   "source": "The Verge",
-   "date": "2026-12-17T15:41:55+00:00",
-   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
    "link": "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147/",
    "source": "CineD",
@@ -243,33 +288,6 @@
    "summary": "DJI has introduced the Osmo Mobile 9 in China, the latest version of its smartphone gimbal, promising a wide range of improvements. [ Read More ]",
    "img": "https://petapixel.com/assets/uploads/2026/12/DJI-Osmo-Mobile-9-PetaPixel-Cover.jpg",
    "cat": "Drones"
-  },
-  {
-   "title": "Samyang’s One-of-a-Kind AF 28-135mm f/2.8 Lens Could Be a Head-Turner",
-   "link": "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner/",
-   "source": "PetaPixel",
-   "date": "2026-12-17T14:40:58+00:00",
-   "summary": "Samyang is gearing up to release an impressive lens at CP+ 2027 in February. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/samyang-af-28-135-featured.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Where’s the joy(stick)? What the Nikon Z50II taught me about a tiny control",
-   "link": "https://www.dpreview.com/opinion/wheres-the-joystick-what-the-nikon-z50ii-taught-me-about-a-tiny-control/",
-   "source": "DPReview",
-   "date": "2026-12-17T14:36:35+00:00",
-   "summary": "A D-pad can move the focus point, but it isn't the same as a joystick under your thumb.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/GN-puddle-autofocus-issue-16x9-Lead-1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Waterfall photography, from Missouri’s Ozarks to Iceland",
-   "link": "https://www.dpreview.com/articles/waterfall-photography-from-missouris-ozarks-to-iceland/",
-   "source": "DPReview",
-   "date": "2026-12-17T14:28:40+00:00",
-   "summary": "WaterfallJoe started with a Nikon D3300 at car meets and now travels for waterfalls. He explains why rain, the OM-1 Mark II and the OM-3 work for his landscapes.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR-C-GN-glen-falls-me-WaterfallJoe.jpg",
-   "cat": "Cameras"
   },
   {
    "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
@@ -299,15 +317,6 @@
    "cat": "Drones"
   },
   {
-   "title": "CineD in 2026 – A Year of Stories, Lab Tests and Your Comments",
-   "link": "https://www.cined.com/cined-2026-in-numbers/",
-   "source": "CineD",
-   "date": "2026-12-17T13:07:53+00:00",
-   "summary": "CineD 2026 in numbers: 1,016 articles, 26 reviews, 81 educational articles, 10 Lab Tests, 53 Focus Check episodes, six new MZed courses, the OrBrella and the 10…",
-   "img": "https://www.cined.com/content/uploads/2026/12/CineD-2026-Year-in-Review-featured-300x169.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
    "source": "Search Engine Journal",
@@ -315,15 +324,6 @@
    "summary": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep & Drop In…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Hasselblad’s XCD 65mm F1.7 is the company’s fastest medium format prime",
-   "link": "https://www.dpreview.com/news/hasselblad-xcd-65-1p7-e-announcement/",
-   "source": "DPReview",
-   "date": "2026-12-17T13:00:00+00:00",
-   "summary": "It ushers in big changes to the shutter and autofocus motors, too.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/Image-6-X2D-II-100C-XCD-65E-16x9-Lead-1.jpg",
-   "cat": "Cameras"
   },
   {
    "title": "How to Develop a Signature Instagram Reels Style That Gets Shared",
@@ -387,15 +387,6 @@
    "summary": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "This DJI Flip Drone Bundle Could Be the Perfect Holiday Stocking Stuffer",
-   "link": "https://nofilmschool.com/dji-flip-drone-bundle",
-   "source": "No Film School",
-   "date": "2026-12-16T19:00:02+00:00",
-   "summary": "This could be a perfect holiday stocking stuffer if you’re looking for a gift for yourself or a filmmaker in your life who’s been interested in aerial videography but…",
-   "img": "https://nofilmschool.com/media-library/a-family-plays-with-a-dog-as-a-drone-flies-overhead-in-a-mountain-meadow.jpg?id=68941860&width=980",
-   "cat": "Drones"
   },
   {
    "title": "Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone",
@@ -485,6 +476,15 @@
    "date": "2026-12-15T16:36:38+00:00",
    "summary": "Japan is taking another step toward reducing its dependence on foreign-made drone technology, and this time, it’s focusing on something that often gets less attention…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "cat": "Drones"
+  },
+  {
+   "title": "While Part 108 Waits, the FAA’s BVLOS Waiver Strategy Is Paying Off",
+   "link": "https://dronelife.com/2026/12/15/faa-bvlos-waivers-utility-drone-operations/",
+   "source": "DroneLife",
+   "date": "2026-12-15T16:15:10+00:00",
+   "summary": "Four major U.S. utilities receive similar approvals to operate multiple drones simultaneously, reflecting years of work to streamline commercial drone permissions. While…",
+   "img": "",
    "cat": "Drones"
   },
   {
