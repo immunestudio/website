@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-19T00:32:37.101694+00:00",
+ "updated": "2026-12-19T06:29:59.866082+00:00",
  "items": [
+  {
+   "title": "Cybersecurity leaders are not alright",
+   "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T02:45:00+00:00",
+   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
+   "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
+   "source": "DPReview",
+   "date": "2026-12-19T01:10:22+00:00",
+   "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/08/m_gi_adobe_photoshop_wordmark.jpeg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "What Colossal didn’t say about its dire wolves",
+   "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T01:10:18+00:00",
+   "summary": "The dire wolf story is coming apart.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "Peak Design wants your opinions on dual camera straps",
    "link": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
@@ -200,15 +227,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "25 Last-Minute Photography Gifts for Every Budget",
-   "link": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
-   "source": "PetaPixel",
-   "date": "2026-12-18T19:00:59+00:00",
-   "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-18-2026-PetaPixel-Cover.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
    "link": "https://dronelife.com/2026/12/18/apellix-military-manufacturing-modernization/",
    "source": "DroneLife",
@@ -290,15 +308,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "007 First Light is getting a sequel",
-   "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "source": "The Verge",
-   "date": "2026-12-18T15:18:04+00:00",
-   "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
    "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
    "source": "Search Engine Journal",
@@ -306,15 +315,6 @@
    "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked. The post Google, Bing & ChatGPT…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "The Snap Specs are a disaster",
-   "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "source": "The Verge",
-   "date": "2026-12-18T14:39:32+00:00",
-   "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
