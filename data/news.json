@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-19T18:23:29.874819+00:00",
+ "updated": "2026-12-20T00:24:08.851396+00:00",
  "items": [
+  {
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T21:26:42+00:00",
+   "summary": "NYC passed a separate ban on December 12.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T20:43:28+00:00",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch",
+   "date": "2026-12-19T20:05:57+00:00",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
@@ -173,24 +200,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "date": "2026-12-18T23:43:27+00:00",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "date": "2026-12-18T23:04:08+00:00",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
    "link": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
    "source": "PetaPixel",
@@ -198,15 +207,6 @@
    "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
    "img": "https://petapixel.com/assets/uploads/2026/12/pristine-stars-featured.jpg",
    "cat": "Cameras"
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "date": "2026-12-18T22:37:33+00:00",
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "The Art of the Poster: How an Indie Illustrator Turns Films Like ‘Licorice Pizza’ Into Key Art",
