@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-21T06:58:23.957877+00:00",
+ "updated": "2026-12-21T12:42:56.424991+00:00",
  "items": [
+  {
+   "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
+   "link": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
+   "source": "CineD",
+   "date": "2026-12-21T12:34:47+00:00",
+   "summary": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while…",
+   "img": "https://www.cined.com/content/uploads/2026/12/nanlite-mr-1-rear-camera-selfie-light-featured-300x169.jpg",
+   "cat": "Audio and Light"
+  },
+  {
+   "title": "Researchers Measure How People React to Different War Photographs",
+   "link": "https://petapixel.com/2026/12/21/researchers-measure-how-people-react-to-different-war-photographs/",
+   "source": "PetaPixel",
+   "date": "2026-12-21T12:07:50+00:00",
+   "summary": "War photography is one of the most powerful forms of visual journalism, but not all images of conflict affect viewers in the same way. A new study has investigated which…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Ukraine-War-Damage.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge",
+   "date": "2026-12-21T12:00:00+00:00",
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "We’re getting a Halo movie and Warcraft TV series",
+   "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+   "source": "The Verge",
+   "date": "2026-12-21T11:53:59+00:00",
+   "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Lomography Joseph Petzval 35 T/1.7 Cine Lens Announced – PL Mount, Seven Swirl Levels, Focus-Coupled Bokeh Control",
+   "link": "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control/",
+   "source": "CineD",
+   "date": "2026-12-21T09:43:55+00:00",
+   "summary": "Lomography has just taken its Petzval look to the professional set. The Lomography Petzval cine lens, officially the Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, is…",
+   "img": "https://www.cined.com/content/uploads/2026/12/lomography-joseph-petzval-35-t1-7-pl-cine-lens-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
+   "link": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
+   "source": "CineD",
+   "date": "2026-12-21T09:00:42+00:00",
+   "summary": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it…",
+   "img": "https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -182,24 +236,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-   "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-   "source": "TechCrunch",
-   "date": "2026-12-19T21:26:42+00:00",
-   "summary": "NYC passed a separate ban on December 12.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "source": "TechCrunch",
-   "date": "2026-12-19T20:43:28+00:00",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
    "link": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
    "source": "PetaPixel",
@@ -243,33 +279,6 @@
    "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post Fake…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
-   "link": "https://petapixel.com/2026/12/19/photographer-spends-five-years-with-the-disappearing-fisherman-of-sicily/",
-   "source": "PetaPixel",
-   "date": "2026-12-19T12:00:48+00:00",
-   "summary": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/photographer-fisherman-featurew.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
-   "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
-   "source": "DPReview",
-   "date": "2026-12-19T01:10:22+00:00",
-   "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/08/m_gi_adobe_photoshop_wordmark.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Peak Design wants your opinions on dual camera straps",
-   "link": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
-   "source": "DPReview",
-   "date": "2026-12-19T00:07:28+00:00",
-   "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/m_gi_peak_design_logo_black.jpeg",
-   "cat": "Cameras"
   },
   {
    "title": "Apellix Joins $90 Million Initiative to Modernize U.S. Military Manufacturing",
@@ -398,15 +407,6 @@
    "cat": "Marketing"
   },
   {
-   "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
-   "link": "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147/",
-   "source": "CineD",
-   "date": "2026-12-17T15:00:24+00:00",
-   "summary": "It records full-frame 5K Open Gate in internal X-OCN RAW; its rolling shutter measured 13.3ms with Dual Gain on, and three of our ten most-read articles this year are…",
-   "img": "https://www.cined.com/content/uploads/2026/12/CineD_Focus-Check_ep147_1920x1080-300x169.jpeg",
-   "cat": "Drones"
-  },
-  {
    "title": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
    "link": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
    "source": "DroneLife",
@@ -494,6 +494,15 @@
    "date": "2026-12-16T07:36:38+00:00",
    "summary": "Japan is taking another step toward reducing its dependence on foreign-made drone technology, and this time, it’s focusing on something that often gets less attention…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/Terra-Drone-B1-interceptor-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
+   "cat": "Drones"
+  },
+  {
+   "title": "FlytBase and Lighthouse tackle a major BVLOS approval hurdle",
+   "link": "https://dronedj.com/2026/12/15/flytbase-lighthouse-bvlos-drone-200/",
+   "source": "DroneDJ",
+   "date": "2026-12-16T07:21:20+00:00",
+   "summary": "Commercial drone operators looking to fly beyond visual line of sight (BVLOS) have another option to explore, particularly when their missions require flying above 200…",
+   "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/FlytBase-Lighthouse-bvlos-drone-200.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
   },
   {
