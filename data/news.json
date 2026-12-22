@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-22T00:34:41.955608+00:00",
+ "updated": "2026-12-22T06:44:32.126255+00:00",
  "items": [
+  {
+   "title": "Dale’s 2026 photo of the year: Polar bears killing time",
+   "link": "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time/",
+   "source": "DPReview",
+   "date": "2026-12-22T02:04:18+00:00",
+   "summary": "It looks like a fight. It's actually two bears passing the time while they wait for sea ice to form. And that wait is getting longer.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR-E-GN-polar-bears-IMG-2379-16x9-Lead-1.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
@@ -51,7 +60,7 @@
    "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
    "source": "TechCrunch",
    "date": "2026-12-21T21:46:02+00:00",
-   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
    "img": "",
    "cat": "Tech and AI"
   },
@@ -218,7 +227,7 @@
    "cat": "Cameras"
   },
   {
-   "title": "Sony withdraws its offer to acquire Tamron",
+   "title": "Tamron confirms Sony has called off its acquisition offer",
    "link": "https://www.dpreview.com/news/sony-withdraws-its-offer-to-acquire-tamron/",
    "source": "DPReview",
    "date": "2026-12-21T18:40:14+00:00",
@@ -290,7 +299,7 @@
    "cat": "Cameras"
   },
   {
-   "title": "Sony Withdraws Proposal to Acquire Tamron: Report",
+   "title": "Sony Withdraws Proposal to Acquire Tamron (Updated)",
    "link": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
    "source": "PetaPixel",
    "date": "2026-12-21T17:23:23+00:00",
@@ -305,15 +314,6 @@
    "date": "2026-12-21T16:59:46+00:00",
    "summary": "Fujifilm designed the special-edition camera with K-pop group BTS, featuring a motif that represents each of the band's seven members.",
    "img": "https://www.dpreview.com/wp-content/uploads/2026/12/instax-SQUARE-2-BTS-013-basic-promotional-image-16x9-Lead-1.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Brightin Star’s Satin Gold Filter Promises Warm and Fuzzy Photos",
-   "link": "https://petapixel.com/2026/12/21/brightin-stars-satin-gold-filter-promises-warm-and-fuzzy-photos/",
-   "source": "PetaPixel",
-   "date": "2026-12-21T16:30:18+00:00",
-   "summary": "Brightin Star has introduced a new 1/4 Satin Gold Diffusion Filter designed to soften highlights, lower contrast, and add subtle golden warmth to photos and video. […",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Brightin-Star-Gold-Filter-PetaPixel-Cover.jpg",
    "cat": "Cameras"
   },
   {
@@ -389,11 +389,11 @@
    "cat": "Audio and Light"
   },
   {
-   "title": "Google Cloud Recommends A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
+   "title": "Google Pulls Cloud Post On A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
    "source": "Search Engine Journal",
    "date": "2026-12-20T13:04:43+00:00",
-   "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post…",
+   "summary": "Google removed a Cloud post recommending Markdown pages and llms.txt for AI crawlers, saying it didn't reflect Google Search's guidance. The post Google Pulls Cloud Post…",
    "img": "",
    "cat": "Marketing"
   },
