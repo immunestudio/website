@@ -831,3 +831,8 @@ main{counter-reset:sec}
 
 /* no section numbers */
 .stage .tag::before{content:none!important}
+
+/* ===== headings: plain white text with a purple glow stroke (#290044 / #410445) ===== */
+#services,#results,#pricing,#contact{--gl:65,4,69}
+#work,#process,#faq,#intro,.terms,main.sub{--gl:41,0,68}
+.sh h2,.terms-h h3{color:#fff;-webkit-text-stroke:1px rgba(var(--gl),.95);paint-order:stroke fill;text-shadow:0 0 3px rgba(var(--gl),1),0 0 14px rgba(var(--gl),1),0 0 32px rgba(var(--gl),.95),0 0 64px rgba(var(--gl),.8)}
