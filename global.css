@@ -828,3 +828,6 @@ main{counter-reset:sec}
 @media(prefers-reduced-motion:reduce){.sv,.sv.rv,.sv.rv.in{animation:none}}
 .stage .tag.big{background:none!important;-webkit-text-fill-color:currentColor;color:#f3f3f3;border-bottom-color:transparent}
 .stage .tag.big::before{-webkit-text-fill-color:currentColor;color:rgba(243,243,243,.4)}
+
+/* no section numbers */
+.stage .tag::before{content:none!important}

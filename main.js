@@ -39,8 +39,13 @@
   function sizeBg(){ BW = bg.width = innerWidth; BH = bg.height = innerHeight; }
   sizeBg(); addEventListener('resize', sizeBg);
   addEventListener('pointermove', function(e){ mx = e.clientX; my = e.clientY; });
+  var PA = [41,0,68], PB = [65,4,69];   // #290044, #410445
+  var DOT = {home:PA,intro:PA,services:PB,work:PA,results:PB,process:PA,pricing:PB,faq:PA,contact:PB,footer:PA}, dc = PA.slice();
   function wave(time){
     var s = 20, tt = time * 0.00022;
+    // dot colour eases between two purples depending on the section on screen
+    var sec = document.documentElement.getAttribute('data-sec'), tgt = DOT[sec] || DOT.home;
+    for (var q = 0; q < 3; q++) dc[q] += (tgt[q] - dc[q]) * 0.05;
     bx.clearRect(0, 0, BW, BH);   // transparent: the .bgfx backdrop (changes per section) shows through
     for (var y = 0; y < BH + s; y += s) {
       for (var x = 0; x < BW + s; x += s) {
@@ -49,7 +54,7 @@
         var dx = x - mx, dy = y - my, d = Math.sqrt(dx * dx + dy * dy);
         var lift = d < 150 ? (1 - d / 150) : 0;     // dots swell near the pointer
         var r = 0.5 + k * 1.5 + lift * 1.6;
-        bx.fillStyle = lift > 0.15 ? 'rgba(243,243,243,' + (0.3 + lift * 0.65) + ')' : 'rgba(255,255,255,' + (0.03 + k * k * 0.3) + ')';
+        bx.fillStyle = lift > 0.15 ? 'rgba(243,243,243,' + (0.3 + lift * 0.65) + ')' : 'rgba(' + dc[0].toFixed(0) + ',' + dc[1].toFixed(0) + ',' + dc[2].toFixed(0) + ',' + (0.35 + k * 0.65).toFixed(2) + ')';
         bx.beginPath(); bx.arc(x, y + (z - 1) * 7, r, 0, 6.283); bx.fill();
       }
     }

@@ -18,7 +18,7 @@
     items.forEach(function(it){
       it.tag.style.transform = 'none';
       it.w = it.tag.offsetWidth; it.h = it.tag.offsetHeight;
-      it.S = Math.max(1, Math.min(vw * (vw < 700 ? .86 : .78) / it.w, 24));
+      it.S = Math.max(1, Math.min(vw * (vw < 700 ? .8 : .6) / it.w, 24));
     });
     update();
   }
@@ -33,7 +33,8 @@
       var d = clamp((u - .72) / .28);                 // details come last
       var S = it.S + (1 - it.S) * e;
       var sx = (vw - it.w * it.S) / 2, sy = (vh - it.h * it.S) / 2;
-      var tx = (1 - e) * (sx - r.left), ty = (1 - e) * (sy - r.top);
+      var ex = ease(clamp((u - .4) / .36));   // slides left a little ahead of the shrink
+      var tx = (1 - ex) * (sx - r.left), ty = (1 - e) * (sy - r.top);
       var big = e < .98;
       it.tag.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px,0) scale(' + S.toFixed(3) + ')';
       it.tag.style.opacity = (u >= 1 || e >= 1) ? 1 : fade.toFixed(2);
