@@ -1,7 +1,7 @@
 (function(){
   var CATS = ['All', 'Cameras', 'Drones', 'Audio and Light', 'Marketing', 'Tech and AI'];
   var PROMO = [
-    ['Turn trends into content', 'Seen a new camera or drone? We turn ideas like these into reels and ads for your brand.', 'Get a free reel', 'index.html#contact'],
+    ['Turn trends into content', 'Seen a new camera or drone? We turn ideas like these into reels and ads for your brand.', 'Start a project', 'index.html#contact'],
     ['Need ads that perform?', 'Meta and Google campaigns with creative, targeting and tracking built in.', 'See our services', 'index.html#services'],
     ['Real estate or factory?', 'Cinematic films and aerial shots that help your project stand out.', 'See our work', 'index.html#work']
   ];

@@ -10,7 +10,7 @@
   // whatsapp form
   document.getElementById('cf').addEventListener('submit', function(e){
     e.preventDefault();
-    var msg = 'Hello Immune Studio, I am ' + n.value + '.\nBusiness: ' + b.value + '\n' + (m.value || 'I would like my free reel.');
+    var msg = 'Hello Immune Studio, I am ' + n.value + '.\nBusiness: ' + b.value + '\n' + (m.value || 'I would like to start a project.');
     window.open('https://wa.me/8801942319600?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 

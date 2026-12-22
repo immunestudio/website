@@ -784,3 +784,16 @@ html:not([data-sec]) .bgfx{background:linear-gradient(180deg,#000 0%,#121212 55%
 .plan ul{align-content:start}
 .plan li::before{border-color:#e8e8e8}
 .plan .pr{white-space:nowrap}
+
+/* ===== section label: editorial rule + tracked caps (replaces the pill) ===== */
+.tag,.team .tag{display:inline-flex;align-items:center;gap:14px;padding:0;border:0;border-radius:0;background:none!important;backdrop-filter:none;font:600 12px var(--display);letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.tag i{width:34px;height:1px;border-radius:0;background:linear-gradient(90deg,transparent,#f3f3f3)!important;box-shadow:none!important;position:relative}
+.tag i::after{content:"";position:absolute;right:-1px;top:-2px;width:5px;height:5px;border-radius:50%;background:#f3f3f3}
+.sh .tag,.hero .tag{margin-bottom:14px}
+/* ===== services: each card glows in its own shade of purple ===== */
+.sv{--pg:167,139,250;border-color:rgba(var(--pg),.38);box-shadow:0 0 34px rgba(var(--pg),.2),0 18px 40px rgba(0,0,0,.5)}
+.sv:nth-child(1){--pg:167,139,250}.sv:nth-child(2){--pg:139,92,246}.sv:nth-child(3){--pg:192,132,252}.sv:nth-child(4){--pg:124,58,237}
+.sv:nth-child(5){--pg:147,51,234}.sv:nth-child(6){--pg:183,148,246}.sv:nth-child(7){--pg:109,40,217}
+.sv::before{background:radial-gradient(300px circle at 50% 0,rgba(var(--pg),.42),transparent 70%)!important;opacity:.55}
+.sv:hover{border-color:rgba(var(--pg),.95);box-shadow:0 26px 56px rgba(0,0,0,.65),0 0 56px rgba(var(--pg),.5)}
+.sv:hover::before{opacity:1}
