@@ -797,3 +797,34 @@ html:not([data-sec]) .bgfx{background:linear-gradient(180deg,#000 0%,#121212 55%
 .sv::before{background:radial-gradient(300px circle at 50% 0,rgba(var(--pg),.42),transparent 70%)!important;opacity:.55}
 .sv:hover{border-color:rgba(var(--pg),.95);box-shadow:0 26px 56px rgba(0,0,0,.65),0 0 56px rgba(var(--pg),.5)}
 .sv:hover::before{opacity:1}
+
+/* ===== scroll titles: huge section word that settles into the corner ===== */
+main{counter-reset:sec}
+.stage{position:relative}
+.stage .tag{counter-increment:sec;transform-origin:0 0;will-change:transform,opacity;position:relative;z-index:60;pointer-events:none;gap:0;font:700 13px var(--display);letter-spacing:.22em;color:#fff}
+.stage .tag i{display:none}
+.stage .tag::before{content:"0" counter(sec) "\00a0\00a0/\00a0\00a0";color:rgba(255,255,255,.5);font-weight:500}
+.stage .tag.big{background:linear-gradient(180deg,#fff 20%,#8a8c8e 110%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.stage .tag.big::before{-webkit-text-fill-color:rgba(255,255,255,.45)}
+.stage .tag{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.18)}
+.stage.sh .tag::after{content:"";display:none}
+.stage h2,.stage>p,.stage .sc-hint{opacity:var(--d,1);transform:translateY(calc((1 - var(--d,1)) * 34px))}
+.stage>*:not(.tag):not(h2):not(p){opacity:var(--d,1)}
+.svc-sec{overflow-x:clip;overflow-y:visible}
+#work,#results,#process,#pricing,#faq,#contact,.showcase{overflow-x:clip}
+
+/* ===== services: black/grey glass that floats and tilts; purple only on hover ===== */
+.svg{perspective:1200px}
+.sv,.sv.rv,.sv.rv.in{--pg:167,139,250;border:1px solid rgba(255,255,255,.12);background:linear-gradient(150deg,rgba(62,63,67,.5),rgba(10,10,11,.82) 70%);box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.1);transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .4s,box-shadow .4s,background .4s,opacity .7s;transform-style:preserve-3d;animation:svfloat 7s ease-in-out var(--fd,0s) infinite}
+@keyframes svfloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.sv:nth-child(even){animation-duration:8.5s}
+.sv:nth-child(1){--pg:167,139,250}.sv:nth-child(2){--pg:139,92,246}.sv:nth-child(3){--pg:192,132,252}.sv:nth-child(4){--pg:124,58,237}
+.sv:nth-child(5){--pg:147,51,234}.sv:nth-child(6){--pg:183,148,246}.sv:nth-child(7){--pg:109,40,217}
+.sv::before{background:radial-gradient(340px circle at var(--mx,50%) var(--my,0%),rgba(var(--pg),.5),transparent 68%)!important;opacity:0;transition:opacity .4s}
+.sv:hover,.sv.rv.in:hover{border-color:rgba(var(--pg),.9);background:linear-gradient(150deg,rgba(var(--pg),.22),rgba(10,10,11,.86) 72%);box-shadow:0 30px 60px rgba(0,0,0,.65),0 0 54px rgba(var(--pg),.45),inset 0 1px 0 rgba(var(--pg),.5);animation-play-state:paused}
+.sv:hover::before{opacity:1}
+.sv:hover .ic{background:rgba(var(--pg),.25);border-color:rgba(var(--pg),.7)}
+.sv:hover h3{text-shadow:0 0 24px rgba(var(--pg),.8)}
+@media(prefers-reduced-motion:reduce){.sv,.sv.rv,.sv.rv.in{animation:none}}
+.stage .tag.big{background:none!important;-webkit-text-fill-color:currentColor;color:#f3f3f3;border-bottom-color:transparent}
+.stage .tag.big::before{-webkit-text-fill-color:currentColor;color:rgba(243,243,243,.4)}
