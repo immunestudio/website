@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-24T00:33:51.686337+00:00",
+ "updated": "2026-12-24T13:04:54.392964+00:00",
  "items": [
+  {
+   "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+   "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-24T13:00:44+00:00",
+   "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
+   "link": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
+   "source": "PetaPixel",
+   "date": "2026-12-24T13:00:01+00:00",
+   "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/ASUS-Unveils-Five-New-ROG-OLED-PetaPixel-Cover.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+   "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+   "source": "The Verge",
+   "date": "2026-12-24T13:00:00+00:00",
+   "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "source": "The Verge",
+   "date": "2026-12-24T12:34:55+00:00",
+   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Vintage Photographs Document a Century of Hidden Love",
+   "link": "https://petapixel.com/2026/12/24/vintage-photographs-document-a-century-of-hidden-love/",
+   "source": "PetaPixel",
+   "date": "2026-12-24T12:00:41+00:00",
+   "summary": "These photographs document a century of romantic relationships between men, from the 1850s to the 1950s. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/loving-ii-feature.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge",
+   "date": "2026-12-24T12:00:00+00:00",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "source": "The Verge",
+   "date": "2026-12-24T11:27:03+00:00",
+   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975",
+   "cat": "Drones"
+  },
+  {
+   "title": "The New LinkedIn: Getting Seen, Building Trust, and Turning Attention Into Business",
+   "link": "https://www.socialmediaexaminer.com/the-new-linkedin-getting-seen-building-trust-and-turning-attention-into-business/",
+   "source": "Social Media Examiner",
+   "date": "2026-12-24T11:00:00+00:00",
+   "summary": "Wondering how LinkedIn’s verification badges and new feed changes affect who sees your posts? Want to know what kind of LinkedIn content gets reposted, saved, and brings…",
+   "img": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/12/SMMP750_AI.jpg",
+   "cat": "Marketing"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge",
+   "date": "2026-12-24T10:50:37+00:00",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News",
+   "link": "https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/",
+   "source": "Social Media Examiner",
+   "date": "2026-12-24T10:30:00+00:00",
+   "summary": "Can’t travel in April? Virtual Tickets include AI Business World plus the full Social Media Marketing World program. Show me Virtual Friday is almost here! Before you…",
+   "img": "",
+   "cat": "Marketing"
+  },
+  {
+   "title": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
+   "link": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
+   "source": "CineD",
+   "date": "2026-12-24T10:21:26+00:00",
+   "summary": "Atomos has just released AtomOS 12.9.0, a free firmware update for the Ninja TX, Ninja TX GO, and Ninja RAW. The three 5-inch monitor-recorders can now calibrate their…",
+   "img": "https://www.cined.com/content/uploads/2026/12/atomos-ninja-atomos-12-9-panasonic-lumix-shx1-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX",
+   "link": "https://nofilmschool.com/lumix-production-workflow",
+   "source": "No Film School",
+   "date": "2026-12-24T04:40:29+00:00",
+   "summary": "Are you an indie filmmaker, or perhaps a professional videographer working with your own tight-knit production crew, looking for the ideal camera to streamline your…",
+   "img": "https://nofilmschool.com/media-library/a-person-holds-a-professional-video-camera-with-a-large-lens-in-front-of-a-wooden-door.jpg?id=68952226&width=980",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-24T01:08:15+00:00",
+   "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can…",
+   "img": "",
+   "cat": "Marketing"
+  },
   {
    "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
@@ -218,33 +335,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "The 2026 photography gear DPReview readers want most",
-   "link": "https://www.dpreview.com/articles/the-2026-photography-gear-dpreview-readers-want-most/",
-   "source": "DPReview",
-   "date": "2026-12-23T16:41:26+00:00",
-   "summary": "We asked our community last week what gear you wished would magically appear at your door, and here is what you said was most important to acquire.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR-C-GN-nick10-nikon-ft-camera-box-and-camera-NP2_6271_01.jpeg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "The One Clint Eastwood Quote That Made Him a Great Artist",
-   "link": "https://nofilmschool.com/clint-eastwood-filmmaking-quote",
-   "source": "No Film School",
-   "date": "2026-12-23T16:38:57+00:00",
-   "summary": "Clint Eastwood has passed away at 96, closing the curtain on a run that is almost impossible to wrap your head around. He won multiple Oscars, worked across seven…",
-   "img": "https://nofilmschool.com/media-library/quote-of-the-day-by-clint-eastwood.jpg?id=66858103&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "How 'The Bear' Cinematographer Andrew Wehde Reinvented the Show’s Look for Season 5",
-   "link": "https://nofilmschool.com/andrew-wehde-the-bear-cinematography",
-   "source": "No Film School",
-   "date": "2026-12-23T16:30:02+00:00",
-   "summary": "The Bear returned for its fifth and final season, and it didn't just pick up the pace; you got a whole new frame to watch the chefs cook, both literally and…",
-   "img": "https://nofilmschool.com/media-library/chef-read-how-the-sound-team-from-the-bear-captures-great-audio-chef.webp?id=52191832&width=980",
-   "cat": "Cameras"
-  },
-  {
    "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
    "source": "Search Engine Journal",
@@ -263,24 +353,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "NEEWER’s tiny 40 g flash solves a real problem for photographers who shoot with large lenses",
-   "link": "https://www.dpreview.com/news/neewers-tiny-40-g-flash-solves-a-real-problem-for-photographers-who-shoot-with-large-lenses/",
-   "source": "DPReview",
-   "date": "2026-12-23T16:01:26+00:00",
-   "summary": "A liftable, 360°-rotating hot shoe sounds like a minor tweak until you've tried to fire a miniflash with a lens hood in the way — Neewer's new MR1 Pro addresses exactly…",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/NWR-27-001-FTE-JAN-lead.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "2026, shipped",
-   "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-   "source": "The Verge",
-   "date": "2026-12-23T16:00:00+00:00",
-   "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "Idaho City Halts New Drone Delivery Facilities as Local Concerns Mount",
    "link": "https://dronelife.com/2026/12/23/nampa-drone-delivery-moratorium/",
    "source": "DroneLife",
@@ -288,15 +360,6 @@
    "summary": "Nampa’s six-month moratorium follows a similar move in Portland, Oregon, highlighting the growing role of local governments in commercial drone delivery expansion. The…",
    "img": "",
    "cat": "Drones"
-  },
-  {
-   "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-   "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-   "source": "The Verge",
-   "date": "2026-12-23T15:15:42+00:00",
-   "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "U.S. Department of Transportation Launches $9 Million Drone Infrastructure Inspection Grant Program",
@@ -308,15 +371,6 @@
    "cat": "Drones"
   },
   {
-   "title": "Claude is refusing to do a ton of math now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge",
-   "date": "2026-12-23T15:13:22+00:00",
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
    "link": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
    "source": "Search Engine Journal",
@@ -326,22 +380,13 @@
    "cat": "Marketing"
   },
   {
-   "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
+   "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will via @sejournal, @billhunt",
    "link": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
    "source": "Search Engine Journal",
    "date": "2026-12-23T15:00:39+00:00",
-   "summary": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit. The post Stop Chasing Prompt…",
+   "summary": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit. The post A Keyword Planner For…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-   "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-   "source": "The Verge",
-   "date": "2026-12-23T15:00:00+00:00",
-   "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "FCC Bans Sales and Imports of XAG Agricultural Drones, Rebranded DJI Products",
@@ -362,20 +407,11 @@
    "cat": "Drones"
   },
   {
-   "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
+   "title": "Your AI Agent May Need Google’s OK In Search Ads 360 via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
    "source": "Search Engine Journal",
    "date": "2026-12-23T13:04:55+00:00",
-   "summary": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Google To Require…",
-   "img": "",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
-   "link": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-23T13:00:43+00:00",
-   "summary": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Why Reddit Still Matters…",
+   "summary": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Your AI Agent May…",
    "img": "",
    "cat": "Marketing"
   },
@@ -396,15 +432,6 @@
    "summary": "BRINC is bringing automated battery swapping to its Responder DFR drones, promising to keep them available for emergency calls 96% of the time. The new RoboSwap system…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2024/08/brinc-echodyne.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
-   "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-23T00:30:00+00:00",
-   "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post…",
-   "img": "",
-   "cat": "Marketing"
   },
   {
    "title": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse",
@@ -486,33 +513,6 @@
    "summary": "Canadian drone manufacturer AVSS is expanding its manufacturing ambitions after securing a $7.6 million contract to produce its Flying Beehive drone system at scale for…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/08/canada-avss-police-drone-tak.jpg?quality=82&#038;strip=all&#038;w=1498",
    "cat": "Drones"
-  },
-  {
-   "title": "Amazon partners with Zipline to bring drone deliveries nationwide",
-   "link": "https://dronedj.com/2026/12/21/amazon-drone-delivery-zipline/",
-   "source": "DroneDJ",
-   "date": "2026-12-21T18:35:50+00:00",
-   "summary": "Zipline is teaming up with Amazon to bring drone delivery to more customers across the US, potentially making it possible to receive eligible Amazon orders in minutes…",
-   "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/11/zipline-drone-delivery-funding-valuation.jpg?quality=82&#038;strip=all&#038;w=1200",
-   "cat": "Drones"
-  },
-  {
-   "title": "How to Develop a Signature Instagram Reels Style That Gets Shared",
-   "link": "https://www.socialmediaexaminer.com/how-to-develop-a-signature-instagram-reels-style-that-gets-shared/",
-   "source": "Social Media Examiner",
-   "date": "2026-12-17T11:00:00+00:00",
-   "summary": "Wondering why your Instagram Reels get skipped while other creators’ videos get shared? Want to build one recognizable Reels series that Instagram recommends to people…",
-   "img": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/12/SMMP749_AI.jpg",
-   "cat": "Marketing"
-  },
-  {
-   "title": "Video Edit Checklist Prompt, AI Search Everywhere Optimization, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/video-edit-checklist-prompt-ai-search-everywhere-optimization-and-industry-news/",
-   "source": "Social Media Examiner",
-   "date": "2026-12-17T10:30:00+00:00",
-   "summary": "General Access includes all of AI Business World, and through tomorrow it’s $750 off with this week’s extra $100. Save $750 on tickets → Friday is almost here! Before…",
-   "img": "",
-   "cat": "Marketing"
   }
  ]
 }
