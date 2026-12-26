@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T22:23:27.609437+00:00",
+ "updated": "2026-12-26T04:12:34.963275+00:00",
  "items": [
+  {
+   "title": "A look back at the European unicorns of 2026",
+   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
+   "date": "2026-12-25T23:45:00+00:00",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "date": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "'Ebenezer': Creating A New Take On A Classic Tale",
    "link": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
@@ -315,24 +333,6 @@
    "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-   "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-   "source": "The Verge",
-   "date": "2026-12-24T13:00:00+00:00",
-   "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-   "source": "The Verge",
-   "date": "2026-12-24T12:34:55+00:00",
-   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
