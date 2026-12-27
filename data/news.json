@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-27T12:30:52.931291+00:00",
+ "updated": "2026-12-27T21:47:47.938871+00:00",
  "items": [
+  {
+   "title": "Elizabeth Holmes has a new legal team",
+   "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T20:46:37+00:00",
+   "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T19:32:22+00:00",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Analog Photographers, You Have Just a Few More Days To Have Your Voice Heard",
+   "link": "https://petapixel.com/2026/12/27/analog-photographers-you-have-just-a-few-more-days-to-have-your-voice-heard/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T18:00:13+00:00",
+   "summary": "FilmFocus and PetaPixel have teamed up to bring the annual film photography survey produced by Kimiyasu Morikawa to a global audience, and you have just a few more days…",
+   "img": "https://petapixel.com/assets/uploads/2026/11/Make-Your-Voice-Heard-in-the-First-Ever-Global-Film-Photography-Survey.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T17:18:49+00:00",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T17:00:00+00:00",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
+   "link": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T16:47:31+00:00",
+   "summary": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/photographer-amazon-lawsuit.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
+   "link": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T16:00:03+00:00",
+   "summary": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie Skowronski wrote the text and shot the…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/skowronski-featured.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T16:00:00+00:00",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
+   "link": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T15:30:23+00:00",
+   "summary": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 ASPH, pairing a revived classic barrel…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/ATUMI-×-JCH-Heritage-Edition-PetaPixel-Cover.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "date": "2026-12-27T15:00:00+00:00",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200…",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
+   "link": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T14:50:29+00:00",
+   "summary": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at the Vatican. [ Read More ]",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Pope-Leo-Christmas-Message.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
+   "link": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
+   "source": "CineD",
+   "date": "2026-12-27T14:32:00+00:00",
+   "summary": "Boris FX has just released Vegas Pro 2027.0.2, the second maintenance update for the 2027 version of its Windows editing software. It speeds up GPU exports, fixes a…",
+   "img": "https://www.cined.com/content/uploads/2026/12/boris-fx-vegas-pro-2027-0-2-update-featured-300x169.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
+   "link": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T14:00:27+00:00",
+   "summary": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in just five minutes, using one roll of…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/the-doors-morrison-hotel-henry.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "source": "The Verge",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+   "link": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T13:31:01+00:00",
+   "summary": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cliff Booth, a sequel to Quentin…",
+   "img": "https://petapixel.com/assets/uploads/2026/11/david-fincher-movie.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Smaller cameras, bigger batteries: 2026’s emerging camera trends",
+   "link": "https://www.dpreview.com/photography/smaller-cameras-bigger-batteries-2026s-emerging-camera-trends/",
+   "source": "DPReview",
+   "date": "2026-12-27T13:00:00+00:00",
+   "summary": "Taking a look at the tech that defined the year.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/10/PI_Sigma_FP2_battery.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Apollo 8 Captured a Photo of a Nuclear Bomb Exploding on Earth That Nobody Knew About",
+   "link": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+   "source": "PetaPixel",
+   "date": "2026-12-27T12:57:19+00:00",
+   "summary": "Apollo 8 is perhaps most famous for returning with Bill Anders' iconic Earthrise photo. Yet it turns out the mission may have returned with another incredible photograph…",
+   "img": "https://petapixel.com/assets/uploads/2026/12/Nuclear-Explosion-From-Space.jpg",
+   "cat": "Cameras"
+  },
   {
    "title": "How China’s EVs became an existential threat to the US",
    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
@@ -101,33 +254,6 @@
    "cat": "Cameras"
   },
   {
-   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "date": "2026-12-26T15:00:00+00:00",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
-   "link": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
-   "source": "PetaPixel",
-   "date": "2026-12-26T14:00:34+00:00",
-   "summary": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness and our need for individuality. [ Read…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/feature-archipeligo-.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Photography Deals Are the Gift That Keeps Giving",
-   "link": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
-   "source": "PetaPixel",
-   "date": "2026-12-26T13:30:40+00:00",
-   "summary": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty of discounts worth putting toward a gift…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-24-2026-PetaPixel-Cover-2.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "KrateoSky Launches With a New Model for Building an American Drone Giant",
    "link": "https://dronelife.com/2026/12/26/american-drone-manufacturing-krateosky/",
    "source": "DroneLife",
@@ -137,15 +263,6 @@
    "cat": "Drones"
   },
   {
-   "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
-   "link": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
-   "source": "DPReview",
-   "date": "2026-12-26T13:00:00+00:00",
-   "summary": "Recapping everything that happened in photo gear and culture this year.",
-   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/gi-year-in-stories-2026-Lead.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "One company says Congress just gave it a green light for deep-sea mining",
    "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
    "source": "The Verge",
@@ -153,15 +270,6 @@
    "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor…",
    "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "cat": "Tech and AI"
-  },
-  {
-   "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
-   "link": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
-   "source": "PetaPixel",
-   "date": "2026-12-26T12:00:18+00:00",
-   "summary": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
-   "cat": "Cameras"
   },
   {
    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -182,78 +290,6 @@
    "cat": "Drones"
   },
   {
-   "title": "A look back at the European unicorns of 2026",
-   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-   "source": "TechCrunch",
-   "date": "2026-12-25T23:45:00+00:00",
-   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "date": "2026-12-25T23:25:29+00:00",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the…",
-   "img": "",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "'Ebenezer': Creating A New Take On A Classic Tale",
-   "link": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
-   "source": "No Film School",
-   "date": "2026-12-25T19:00:04+00:00",
-   "summary": "It has been said that A Christmas Carol is the most frequently adapted piece of literature ever. By some estimates, there have been more than 270 versions of Charles…",
-   "img": "https://nofilmschool.com/media-library/ebenezer.jpg?id=69010211&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
-   "link": "https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/",
-   "source": "PetaPixel",
-   "date": "2026-12-25T18:30:52+00:00",
-   "summary": "Just like it did last year, Leica has tapped its archives for a very special photography-themed advent calendar: 24 days, 24 different handpicked, ultra-rare items from…",
-   "img": "https://petapixel.com/assets/uploads/2026/12/leica-advent-calendar-2026-featured.jpg",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses",
-   "link": "https://nofilmschool.com/sigma-lenses-for-sony-cameras",
-   "source": "No Film School",
-   "date": "2026-12-25T18:30:02+00:00",
-   "summary": "We know Sony shooters are... how do we say? You guys can be really passionate about the lenses you choose for your Sony cameras. And while it's understandable if you…",
-   "img": "https://nofilmschool.com/media-library/image.png?id=69010208&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "When an '80s Horror Icon Celebrated a Bloody and Queer Christmas",
-   "link": "https://nofilmschool.com/chucky-christmas-horror-episode",
-   "source": "No Film School",
-   "date": "2026-12-25T18:00:04+00:00",
-   "summary": "To me, a feel-good Christmas that has been frozen in time thanks to TV and movies depicts a winter wonderland, families happily spending time together, a sleigh with…",
-   "img": "https://nofilmschool.com/media-library/chucky.png?id=68803711&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "Who Has Directed the Most Christmas Classics?",
-   "link": "https://nofilmschool.com/directors-most-christmas-movies",
-   "source": "No Film School",
-   "date": "2026-12-25T17:30:03+00:00",
-   "summary": "While there are quite a few classic Christmas movies that make for perfect holiday season rewatches, the directors of those movies often never make another Christmas…",
-   "img": "https://nofilmschool.com/media-library/peter-billingsley-smiling-in-a-christmas-story.jpg?id=68785891&width=980",
-   "cat": "Cameras"
-  },
-  {
-   "title": "100 Ideas for Movies About Santa Claus",
-   "link": "https://nofilmschool.com/ideas-for-movies-about-santa",
-   "source": "No Film School",
-   "date": "2026-12-25T17:00:03+00:00",
-   "summary": "Santa Claus is one of those public-domain characters who feels like he launches a movie or franchise every year. He's mythical, and everyone knows most of his lore, so…",
-   "img": "https://nofilmschool.com/media-library/santa-claus-movie-ideas.jpg?id=68963673&width=980",
-   "cat": "Cameras"
-  },
-  {
    "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
    "link": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
    "source": "Search Engine Journal",
@@ -261,33 +297,6 @@
    "summary": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results. The post All SEOs Want For…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-   "source": "The Verge",
-   "date": "2026-12-25T13:00:00+00:00",
-   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge",
-   "date": "2026-12-25T12:00:00+00:00",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
-   "title": "Volkswagen is the canary in China’s automotive coal mine",
-   "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-   "source": "The Verge",
-   "date": "2026-12-25T12:00:00+00:00",
-   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
@@ -306,15 +315,6 @@
    "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
-   "date": "2026-12-24T22:32:42+00:00",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and…",
-   "img": "",
-   "cat": "Tech and AI"
   },
   {
    "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
