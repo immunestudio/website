@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T22:59:05.384602+00:00",
+ "updated": "2026-12-30T04:37:25.187611+00:00",
  "items": [
+  {
+   "title": "Opinion: reports of photography’s death are greatly exaggerated",
+   "link": "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated/",
+   "source": "DPReview",
+   "date": "2026-12-30T00:11:17+00:00",
+   "summary": "The New York Times published an obituary for the medium. It might be premature.",
+   "img": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR_getty_images_gravestone-e1798585438141.jpg",
+   "cat": "Cameras"
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T00:02:26+00:00",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "source": "The Verge",
+   "date": "2026-12-29T23:24:45+00:00",
+   "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the…",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "cat": "Tech and AI"
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch",
+   "date": "2026-12-29T23:23:56+00:00",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "img": "",
+   "cat": "Tech and AI"
+  },
   {
    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -200,15 +236,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "NASA Photographer Captures Osprey as Massive Space Launch System Rolls By",
-   "link": "https://petapixel.com/2026/12/29/nasa-photographer-captures-osprey-as-massive-space-launch-system-rolls-by/",
-   "source": "PetaPixel",
-   "date": "2026-12-29T16:08:28+00:00",
-   "summary": "As the Space Launch System (SLS) rolled out to its launch pad yesterday, a NASA photographer captured a small osprey just relaxing in the grass. [ Read More ]",
-   "img": "https://petapixel.com/assets/uploads/2026/12/Osprey-SLS-System1.jpg",
-   "cat": "Cameras"
-  },
-  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "source": "TechCrunch",
@@ -290,15 +317,6 @@
    "cat": "Tech and AI"
   },
   {
-   "title": "A new app tries to redefine your relationship with phone calls",
-   "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-   "source": "The Verge",
-   "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
-  },
-  {
    "title": "DJI Dock 4 gets new firmware update focused on regulatory compliance",
    "link": "https://dronedj.com/2026/12/29/dock-4-new-firmware-dji/",
    "source": "DroneDJ",
@@ -306,15 +324,6 @@
    "summary": "DJI has rolled out a new firmware update for its Dock 4 automated drone system, but don’t expect a long list of new features this time. The December release is primarily…",
    "img": "https://dronedj.com/wp-content/uploads/sites/2/2026/10/dji-dock-4-matrice-5td-drone.jpg?quality=82&#038;strip=all&#038;w=1200",
    "cat": "Drones"
-  },
-  {
-   "title": "PlayStation has been training AI on your personal data for months",
-   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "source": "The Verge",
-   "date": "2026-12-29T13:57:14+00:00",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "DJI makes Osmo Nano camera easier to manage with new update",
@@ -351,15 +360,6 @@
    "summary": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale? The post AI Visibility Is The New…",
    "img": "",
    "cat": "Marketing"
-  },
-  {
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "source": "The Verge",
-   "date": "2026-12-29T13:00:00+00:00",
-   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build…",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "cat": "Tech and AI"
   },
   {
    "title": "DJI’s SkyPixel contest returns with over $260,000 in prizes",
